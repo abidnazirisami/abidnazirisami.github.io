@@ -1,0 +1,11 @@
+Reported:,8,4,4,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/pola-rs/polars/issues/30541,Fixed,,,Functional,,,Row-oriented DataFrame construction stores integers other than 1 as `false` in a Boolean column,Ongoing Project
+cumulative_eval,https://github.com/pola-rs/polars/issues/30625,Fixed,,,Functional,,,"`cumulative_eval(..., min_samples=0)` returns one value less than the input length",Ongoing Project
+pl.int_ranges,https://github.com/pola-rs/polars/issues/30643,Pending,,,Functional,,,"`pl.int_ranges(..., dtype=pl.UInt8)` silently turns elements outside the dtype's range into null",Ongoing Project
+GroupBy.having,https://github.com/pola-rs/polars/issues/30691,Pending,,,Functional,,,`GroupBy.having(...).having(...)` applies its predicates only the first time the `GroupBy` is used,Ongoing Project
+merge_sorted,https://github.com/pola-rs/polars/issues/30820,Fixed,,,Functional,,,"`merge_sorted` on an `Enum` key compares category strings, so the output is not sorted",Ongoing Project
+drop_nans,https://github.com/pola-rs/polars/issues/30823,Fixed,,,Functional,,,`drop_nans()` in `group_by().agg()` drops null values whose underlying slot is NaN (regression since 1.35),Ongoing Project
+str.slice,https://github.com/pola-rs/polars/issues/31332,Pending,,,Functional,,,`str.slice` with an offset outside the Int64 range returns null for every string,Ongoing Project
+dt.truncate,https://github.com/pola-rs/polars/issues/31333,Pending,,,Functional,,,`dt.truncate` on `Date` before 1970 returns the day after the bucket start for hour-based widths,Ongoing Project

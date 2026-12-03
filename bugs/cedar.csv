@@ -1,0 +1,6 @@
+Reported:,3,1,1,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/cedar-policy/cedar/issues/2660,Pending,,,Crash,,,A long acyclic entity parent chain overflows the stack and aborts the process while entities are loaded,Ongoing Project
+cedar evaluate --schema,https://github.com/cedar-policy/cedar/issues/2680,Fixed,,,Functional,,,"`cedar evaluate --schema` without `--entities` does not add the schema's action entities, so `action in Action::""group""` is false",Ongoing Project
+@id,https://github.com/cedar-policy/cedar/issues/2732,Pending,,,Functional,,,"`@id(""policy1"")` on the first policy makes the policy set fail with ""duplicate template or policy id""",Ongoing Project

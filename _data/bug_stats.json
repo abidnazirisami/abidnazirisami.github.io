@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-13",
-  "total": 323,
-  "confirmed": 154,
-  "fixed": 82,
-  "accepted": 236,
-  "pending": 54,
-  "rejected": 33,
-  "accepted_pct": "73.1",
-  "system_count": 11,
-  "domain_count": 5,
+  "generated": "2026-12-03",
+  "total": 436,
+  "confirmed": 166,
+  "fixed": 118,
+  "accepted": 284,
+  "pending": 115,
+  "rejected": 37,
+  "accepted_pct": "65.1",
+  "system_count": 30,
+  "domain_count": 9,
   "domains": [
     {
       "name": "Deep learning libraries",
@@ -16,26 +16,26 @@
         {
           "name": "PyTorch",
           "slug": "pytorch",
-          "total": 91,
-          "confirmed": 41,
-          "fixed": 28,
-          "accepted": 69
+          "total": 110,
+          "confirmed": 49,
+          "fixed": 31,
+          "accepted": 80
         },
         {
           "name": "TensorFlow",
           "slug": "tensorflow",
           "total": 61,
-          "confirmed": 38,
-          "fixed": 12,
+          "confirmed": 42,
+          "fixed": 8,
           "accepted": 50
         },
         {
           "name": "JAX",
           "slug": "jax",
-          "total": 38,
+          "total": 46,
           "confirmed": 17,
-          "fixed": 17,
-          "accepted": 34
+          "fixed": 23,
+          "accepted": 40
         }
       ]
     },
@@ -78,6 +78,22 @@
           "confirmed": 0,
           "fixed": 2,
           "accepted": 2
+        },
+        {
+          "name": "NebulaGraph",
+          "slug": "nebula",
+          "total": 2,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        },
+        {
+          "name": "Meilisearch",
+          "slug": "meilisearch",
+          "total": 6,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
         }
       ]
     },
@@ -120,6 +136,162 @@
           "confirmed": 0,
           "fixed": 1,
           "accepted": 1
+        }
+      ]
+    },
+    {
+      "name": "Key-value stores",
+      "systems": [
+        {
+          "name": "Kvrocks",
+          "slug": "kvrocks",
+          "total": 5,
+          "confirmed": 0,
+          "fixed": 4,
+          "accepted": 4
+        },
+        {
+          "name": "Garnet",
+          "slug": "garnet",
+          "total": 5,
+          "confirmed": 0,
+          "fixed": 4,
+          "accepted": 4
+        },
+        {
+          "name": "Dragonfly",
+          "slug": "dragonfly",
+          "total": 3,
+          "confirmed": 0,
+          "fixed": 3,
+          "accepted": 3
+        },
+        {
+          "name": "KeyDB",
+          "slug": "keydb",
+          "total": 5,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        },
+        {
+          "name": "PikiwiDB",
+          "slug": "pikiwidb",
+          "total": 5,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "name": "Cloud infrastructure",
+      "systems": [
+        {
+          "name": "NATS Server",
+          "slug": "nats",
+          "total": 5,
+          "confirmed": 0,
+          "fixed": 3,
+          "accepted": 3
+        },
+        {
+          "name": "EMQX",
+          "slug": "emqx",
+          "total": 1,
+          "confirmed": 0,
+          "fixed": 1,
+          "accepted": 1
+        },
+        {
+          "name": "Kubernetes",
+          "slug": "kubernetes",
+          "total": 7,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        },
+        {
+          "name": "Consul",
+          "slug": "consul",
+          "total": 2,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        },
+        {
+          "name": "Azurite",
+          "slug": "azurite",
+          "total": 8,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "name": "Authorization engines",
+      "systems": [
+        {
+          "name": "Cedar",
+          "slug": "cedar",
+          "total": 3,
+          "confirmed": 0,
+          "fixed": 1,
+          "accepted": 1
+        },
+        {
+          "name": "OpenFGA",
+          "slug": "openfga",
+          "total": 1,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "name": "Data and scientific libraries",
+      "systems": [
+        {
+          "name": "Pillow",
+          "slug": "pillow",
+          "total": 10,
+          "confirmed": 0,
+          "fixed": 7,
+          "accepted": 7
+        },
+        {
+          "name": "Polars",
+          "slug": "polars",
+          "total": 8,
+          "confirmed": 0,
+          "fixed": 4,
+          "accepted": 4
+        },
+        {
+          "name": "NetworkX",
+          "slug": "networkx",
+          "total": 7,
+          "confirmed": 0,
+          "fixed": 4,
+          "accepted": 4
+        },
+        {
+          "name": "SymPy",
+          "slug": "sympy",
+          "total": 2,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
+        },
+        {
+          "name": "Shapely",
+          "slug": "shapely",
+          "total": 1,
+          "confirmed": 0,
+          "fixed": 0,
+          "accepted": 0
         }
       ]
     }

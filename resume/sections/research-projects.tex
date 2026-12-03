@@ -1,91 +1,12 @@
 \section{Research Projects \& Publications}
 
-    % PBT Study
-
-    \begin{samepage}
-        \begin{twocolentry}{
-            \textit{Submitted}
-        }
-            \textbf{A Multi-Domain Study on the Effectiveness of LLMs at Writing Property-Based Tests}
-        \end{twocolentry}
-
-        \headgap
-
-        \begin{onecolentry}
-            \mbox{\textbf{\textit{M M Abid Naziri}}\textsuperscript{*}, Feiran Qin\textsuperscript{*}, Khush Patel, Marcelo d'Amorim} {\footnotesize (\textsuperscript{*}equal contribution)}
-
-            \details{\begin{highlights}
-                \item Studied how well LLMs generalize as Property-Based Test (PBT) writers across \textbf{10} applications from \textbf{5} domains: Deep Learning libraries, databases, system software, compilers, and LLM serving engines.
-                \item Filed \textbf{180} bug reports from the generated PBTs; maintainers confirmed \textbf{65} across all \textbf{5} domains (\textbf{23} fixed).
-                \item Found that low observability is the main obstacle for LLM-based PBT writers, and that domain-specific fuzzers still cover more of the compilers and of \href{https://github.com/postgres/postgres}{PostgreSQL}.
-            \end{highlights}}
-
-            \details{\textbf{Preprint:} \href{https://arxiv.org/pdf/2610.34487}{arXiv [pdf]}}
-            \professionalonly{Property-based testing with LLM agents; \textbf{180} bug reports in \textbf{10} applications from \textbf{5} domains (\textbf{65} confirmed) \href{https://arxiv.org/pdf/2610.34487}{[pdf]}}
-        \end{onecolentry}
-    \end{samepage}
-    %%
-
-    % RBFuzzer
-    \entrygap
-
-    \begin{samepage}
-        \begin{twocolentry}{
-            \textit{Submitted}
-        }
-            \textbf{A Comprehensive Study of Bugs from Deep Learning Library Fuzzers}
-        \end{twocolentry}
-
-        \headgap
-
-        \begin{onecolentry}
-            \mbox{\textbf{\textit{M M Abid Naziri}}, Manideepika Reddy Myaka, Lingjun Liu, Saikat Dutta, Marcelo d'Amorim}
-
-            % \vspace{0.10 cm}
-
-            \details{\begin{highlights}
-                \item Studied \textbf{220} bugs from \textbf{5} state-of-the-art Deep Learning Library testing techniques; found \textbf{70\%} are validation bugs from simple invalid-input patterns, not deep logic errors.
-                \item Built a mutational fuzzing tool from these patterns, uncovering \textbf{46} new bugs in these libraries (\textbf{30} confirmed).
-            \end{highlights}}
-            \professionalonly{Empirical study of \textbf{220} fuzzer-found bugs; a mutational fuzzer built from their patterns found \textbf{46} new bugs (\textbf{30} confirmed)}
-        \end{onecolentry}
-    \end{samepage}
-    %%
-
-    % Flashfuzz
-    \entrygap
-
-
-    \begin{samepage}
-        \begin{twocolentry}{
-            \href{https://conf.researchr.org/home/icst-2026}{ICST 2026}
-        }
-            \textbf{How Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?}
-        \end{twocolentry}
-
-        \headgap
-
-        \begin{onecolentry}
-            \mbox{Feiran Qin, \textbf{\textit{M M Abid Naziri}}, Hengyu Ai, Saikat Dutta, Marcelo d'Amorim}
-
-            % \vspace{0.10 cm}
-
-            \details{\begin{highlights}
-                \item Conducted a study to assess the effectiveness of coverage guided fuzzing to test Deep Learning Library APIs.
-                \item Reported \textbf{42} new bugs in \href{https://github.com/tensorflow/tensorflow}{TensorFlow} and \href{https://github.com/pytorch/pytorch}{PyTorch} (\textbf{14} fixed).
-            \end{highlights}}
-
-            % \vspace{0.10 cm}
-
-            \details{\textbf{Venue:} \href{https://conf.researchr.org/home/icst-2026}{IEEE International Conference on Software Testing, Verification and Validation (ICST 2026)} \href{https://abidnaziri.com/papers/flashfuzz-icst2026.pdf}{[pdf]}}%
-            \professionalonly{Coverage-guided fuzzing with LLM-synthesized harnesses; \textbf{42} new bugs \href{https://abidnaziri.com/papers/flashfuzz-icst2026.pdf}{[pdf]}}\details{ \\}\professionalonly{. }\textbf{Award:} \details{IEEE Computer Society }\professionalonly{IEEE CS }TCSE Best Student Paper Award
-        \end{onecolentry}
-    \end{samepage}
-    %%
+    % Accepted papers come first; papers under review are listed last.
+    % Bug counts (reported, confirmed, fixed, rejected) come from the recorded
+    % bug data in bugs/*.csv, by the tool column, not from the papers. Confirmed
+    % includes fixed. For the PBT study, duplicates are the rows that
+    % bugs/rq3_bugs_reported.csv marks Duplicate=yes; they are counted apart.
 
     % Centaur
-    \entrygap
-
     \begin{samepage}
         \begin{twocolentry}{
             \href{https://conf.researchr.org/home/icse-2026}{ICSE 2026}
@@ -102,13 +23,13 @@
 
             \details{\begin{highlights}
                 \item Designed and implemented \textbf{Centaur}, a neurosymbolic constraint learning tool for DL APIs to generate valid test inputs.
-                \item Uncovered \textbf{26} new bugs in \href{https://github.com/tensorflow/tensorflow}{TensorFlow} and \href{https://github.com/pytorch/pytorch}{PyTorch} (\textbf{18} confirmed).
+                \item Uncovered \textbf{26} new bugs in \href{https://github.com/tensorflow/tensorflow}{TensorFlow} and \href{https://github.com/pytorch/pytorch}{PyTorch} (\textbf{20} confirmed, \textbf{9} fixed).
             \end{highlights}}
 
             % \vspace{0.10 cm}
 
-            \details{\textbf{Venue:} \href{https://conf.researchr.org/details/icse-2026/icse-2026-research-track/272/Testing-Deep-Learning-Libraries-via-Neurosymbolic-Constraint-Learning}{IEEE/ACM International Conference on Software Engineering (ICSE 2026)} \href{https://arxiv.org/pdf/2601.15493}{[pdf]}}%
-            \professionalonly{SMT solving (Z3) with a grammar-guided LLM to learn input constraints; \textbf{26} new bugs (\textbf{18} confirmed) \href{https://arxiv.org/pdf/2601.15493}{[pdf]}}
+            \details{\textbf{Venue:} \href{https://conf.researchr.org/details/icse-2026/icse-2026-research-track/272/Testing-Deep-Learning-Libraries-via-Neurosymbolic-Constraint-Learning}{IEEE/ACM International Conference on Software Engineering (ICSE 2026, Research Track)} \href{https://arxiv.org/pdf/2601.15493}{[pdf]}}%
+            \professionalonly{SMT solving (Z3) with a grammar-guided LLM to learn input constraints; \textbf{26} new bugs (\textbf{20} confirmed) \href{https://arxiv.org/pdf/2601.15493}{[pdf]}}
     \end{onecolentry}
     \end{samepage}
     %%
@@ -138,9 +59,40 @@
 
             % \vspace{0.10 cm}
 
-            \details{\textbf{Venue:} \href{https://conf.researchr.org/details/icse-2026/icse-2026-research-track/301/Misbehavior-Forecasting-for-Focused-Autonomous-Driving-Systems-Testing}{IEEE/ACM International Conference on Software Engineering (ICSE 2026)} \href{https://arxiv.org/pdf/2512.18823}{[pdf]}}%
+            \details{\textbf{Venue:} \href{https://conf.researchr.org/details/icse-2026/icse-2026-research-track/301/Misbehavior-Forecasting-for-Focused-Autonomous-Driving-Systems-Testing}{IEEE/ACM International Conference on Software Engineering (ICSE 2026, Research Track)} \href{https://arxiv.org/pdf/2512.18823}{[pdf]}}%
             \professionalonly{Misbehavior forecasting for simulation-based testing in CARLA; \textbf{128\%} more failures than prior failure predictors \href{https://arxiv.org/pdf/2512.18823}{[pdf]}}
     \end{onecolentry}
+    \end{samepage}
+    %%
+
+    % Flashfuzz
+    \entrygap
+
+    \begin{samepage}
+        \begin{twocolentry}{
+            \href{https://conf.researchr.org/home/icst-2026}{ICST 2026}
+        }
+            \textbf{How Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?}
+        \end{twocolentry}
+
+        \headgap
+
+        \begin{onecolentry}
+            \mbox{Feiran Qin, \textbf{\textit{M M Abid Naziri}}, Hengyu Ai, Saikat Dutta, Marcelo d'Amorim}
+
+            % \vspace{0.10 cm}
+
+            \details{\begin{highlights}
+                \item Studied whether coverage-guided fuzzing (libFuzzer) is effective for testing deep learning library APIs, using \textbf{FlashFuzz}, which synthesizes and repairs a test harness for each API with an LLM (\textbf{1,271} PyTorch and \textbf{786} TensorFlow APIs).
+                \item \textbf{FlashFuzz} achieves up to \textbf{212\%} higher coverage than state-of-the-art deep learning library fuzzers and generates inputs up to \textbf{1,182x} faster.
+                \item Found \textbf{54} new bugs in \href{https://github.com/tensorflow/tensorflow}{TensorFlow} and \href{https://github.com/pytorch/pytorch}{PyTorch} (\textbf{49} confirmed, \textbf{13} fixed).
+            \end{highlights}}
+
+            % \vspace{0.10 cm}
+
+            \details{\textbf{Venue:} \href{https://conf.researchr.org/home/icst-2026}{IEEE International Conference on Software Testing, Verification and Validation (ICST 2026)} \href{https://abidnaziri.com/papers/flashfuzz-icst2026.pdf}{[pdf]}}%
+            \professionalonly{Coverage-guided fuzzing with LLM-synthesized harnesses; \textbf{54} new bugs (\textbf{49} confirmed) \href{https://abidnaziri.com/papers/flashfuzz-icst2026.pdf}{[pdf]}}\details{ \\ \textbf{Award:} IEEE Computer Society TCSE Best Student Paper Award}
+        \end{onecolentry}
     \end{samepage}
     %%
 
@@ -180,7 +132,7 @@
 
     \begin{samepage}
         \begin{twocolentry}{
-            \href{https://conf.researchr.org/track/issta-2025/issta-2025-tool-demonstrations}{ISSTA 2025}
+            \href{https://conf.researchr.org/track/issta-2025/issta-2025-tool-demonstrations}{ISSTA 2025 (Tool Demo)}
         }
             \textbf{BugsInDLLs: A Database of Reproducible Bugs in Deep Learning Libraries\details{ to Enable Systematic Evaluation of Testing Techniques}}
         \end{twocolentry}
@@ -202,6 +154,59 @@
 
             \details{\textbf{Venue:} \href{https://dl.acm.org/doi/pdf/10.1145/3713081.3731739}{International Symposium on Software Testing and Analysis (ISSTA 2025: Tool Demos)} \href{https://abidnaziri.com/papers/bugsindlls.pdf}{[pdf]}}%
             \professionalonly{Benchmark of \textbf{112} reproducible bugs in PyTorch, TensorFlow, and JAX \href{https://abidnaziri.com/papers/bugsindlls.pdf}{[pdf]}}
+        \end{onecolentry}
+    \end{samepage}
+    %%
+
+    % PBT Study (under review)
+    \entrygap
+
+    \begin{samepage}
+        \begin{twocolentry}{
+            \textit{Under review}
+        }
+            \textbf{A Multi-Domain Study on the Effectiveness of LLMs at Writing Property-Based Tests}
+        \end{twocolentry}
+
+        \headgap
+
+        \begin{onecolentry}
+            \mbox{\textbf{\textit{M M Abid Naziri}}\textsuperscript{*}, Feiran Qin\textsuperscript{*}, Khush Patel, Marcelo d'Amorim} {\footnotesize (\textsuperscript{*}equal contribution)}
+
+            \details{\begin{highlights}
+                \item Studied how well LLMs generalize as Property-Based Test (PBT) writers across \textbf{10} applications from \textbf{5} domains: Deep Learning libraries, databases, system software, compilers, and LLM serving engines.
+                \item Filed \textbf{183} bug reports from the generated PBTs, \textbf{44} of them duplicates of reports that others filed independently; maintainers confirmed \textbf{83} of the other \textbf{139} across all \textbf{5} domains (\textbf{39} fixed, \textbf{5} rejected).
+                \item Found that low observability is the main obstacle for LLM-based PBT writers, and that domain-specific fuzzers still cover more of the compilers and of \href{https://github.com/postgres/postgres}{PostgreSQL}.
+            \end{highlights}}
+
+            \details{\textbf{Preprint:} \href{https://arxiv.org/pdf/2610.34487}{arXiv [pdf]}}
+            \professionalonly{Property-based testing with LLM agents; \textbf{183} bug reports in \textbf{10} applications from \textbf{5} domains (\textbf{83} confirmed) \href{https://arxiv.org/pdf/2610.34487}{[pdf]}}
+        \end{onecolentry}
+    \end{samepage}
+    %%
+
+    % RBFuzzer (under review)
+    \entrygap
+
+    \begin{samepage}
+        \begin{twocolentry}{
+            \textit{Under review}
+        }
+            \textbf{A Comprehensive Study of Bugs from Deep Learning Library Fuzzers}
+        \end{twocolentry}
+
+        \headgap
+
+        \begin{onecolentry}
+            \mbox{\textbf{\textit{M M Abid Naziri}}, Manideepika Reddy Myaka, Lingjun Liu, Saikat Dutta, Marcelo d'Amorim}
+
+            % \vspace{0.10 cm}
+
+            \details{\begin{highlights}
+                \item Studied \textbf{220} bugs from \textbf{5} state-of-the-art Deep Learning Library testing techniques; found \textbf{70\%} are validation bugs from simple invalid-input patterns, not deep logic errors.
+                \item Built a mutational fuzzing tool from these patterns, uncovering \textbf{46} new bugs in these libraries (\textbf{32} confirmed, \textbf{10} fixed).
+            \end{highlights}}
+            \professionalonly{Empirical study of \textbf{220} fuzzer-found bugs; a mutational fuzzer built from their patterns found \textbf{46} new bugs (\textbf{32} confirmed)}
         \end{onecolentry}
     \end{samepage}
     %%

@@ -25,6 +25,7 @@ OUT_FILE = REPO_ROOT / "bugs.md"
 # The sibling scripts are imported by name, whether this file is run or imported.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bug_titles import load_titles as load_cached_titles  # noqa: E402
+from apps import domains, load_apps  # noqa: E402
 
 SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1r03ajIybbPeLBqHdxbD54Qghwoy8NjL2weeh89vX7wM/edit?usp=sharing"
 
@@ -102,19 +103,21 @@ APP_LOGOS = {
     ),
 }
 
-APP_CONFIGS = [
-    {"name": "PyTorch", "slug": "pytorch", "file": "pytorch.csv", "category": "Deep Learning"},
-    {"name": "TensorFlow", "slug": "tensorflow", "file": "tensorflow.csv", "category": "Deep Learning"},
-    {"name": "JAX", "slug": "jax", "file": "jax.csv", "category": "Autodiff / ML"},
-    {"name": "vLLM", "slug": "vllm", "file": "vllm.csv", "category": "LLM Serving"},
-    {"name": "SGLang", "slug": "sglang", "file": "sglang.csv", "category": "LLM Serving"},
-    {"name": "ArangoDB", "slug": "arangodb", "file": "arangodb.csv", "category": "Graph Database"},
-    {"name": "cronie", "slug": "cronie", "file": "cronie.csv", "category": "System Daemon"},
-    {"name": "PostgreSQL", "slug": "postgresql", "file": "postgresql.csv", "category": "Database Engine"},
-    {"name": "Clang / LLVM", "slug": "clang_llvm", "file": "clang_llvm.csv", "category": "Compiler / Toolchain"},
-    {"name": "GCC", "slug": "gcc", "file": "gcc.csv", "category": "Compiler / Toolchain"},
-    {"name": "OpenSSH", "slug": "openssh", "file": "openssh.csv", "category": "Security / Network"},
-]
+# The applications and their order come from bugs/apps.json.
+APP_CONFIGS = load_apps()
+
+
+def app_logo(slug: str, name: str) -> str:
+    """The app's own logo, or a neutral badge with its initials."""
+    if slug in APP_LOGOS:
+        return APP_LOGOS[slug]
+    letters = re.sub(r"[^A-Za-z0-9]", "", name)[:3].upper() or "?"
+    return (
+        f'<svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="{html.escape(name)}">'
+        '<rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/>'
+        f'<text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">{html.escape(letters)}</text>'
+        '</svg>'
+    )
 
 STATUS_NORMALIZE = {
     "confirmed": "Confirmed",
@@ -306,7 +309,7 @@ def build_visuals_html(apps_data: List[Dict], total: int, conf: int, fix: int, p
         app_name = app["name"]
         app_slug = app["slug"]
         app_cat = app["category"]
-        logo_svg = APP_LOGOS.get(app_slug, "")
+        logo_svg = app_logo(app_slug, app_name)
 
         c = app["counts"]["Confirmed"]
         fx = app["counts"]["Fixed"]
@@ -414,7 +417,7 @@ def build_collapsible_app_section(app: Dict, cached_titles: Dict[str, str]) -> s
     app_slug = app["slug"]
     app_cat = app["category"]
     app_total = app["total"]
-    logo_svg = APP_LOGOS.get(app_slug, "")
+    logo_svg = app_logo(app_slug, app_name)
 
     c = app["counts"]["Confirmed"]
     fx = app["counts"]["Fixed"]
@@ -774,17 +777,19 @@ def main():
     # Factual Hero Banner without promotional jargon
     content.append('  <div class="bugs-hero-banner">')
     content.append('    <h1 class="bugs-hero-title">Reported Bugs</h1>')
+    # The domains and their order come from bugs/apps.json.
+    domain_names = [name if name.startswith("LLM") else name[0].lower() + name[1:] for name, _ in domains()]
+    domain_list = ", ".join(domain_names[:-1]) + f", and {domain_names[-1]}" if len(domain_names) > 1 else "".join(domain_names)
     content.append(
         '    <p class="bugs-hero-subtitle">'
-        f'A list of <strong>{total_bugs} bugs and issues</strong> reported across <strong>11 open-source applications</strong> '
-        'spanning deep learning frameworks (PyTorch, TensorFlow, JAX), LLM serving engines (vLLM, SGLang), '
-        'databases (ArangoDB, PostgreSQL), compilers (Clang/LLVM, GCC), and system utilities (cronie, OpenSSH). '
+        f'A list of <strong>{total_bugs} bugs and issues</strong> reported across <strong>{len(APP_CONFIGS)} open-source applications</strong> '
+        f'in {len(domain_names)} domains: {html.escape(domain_list)}. '
         f'<strong>{((total_confirmed + total_fixed) / total_bugs * 100):.1f}%</strong> have been confirmed or fixed upstream.'
         '</p>'
     )
     content.append('    <div class="bugs-hero-meta">')
     content.append(f'      <span class="bugs-meta-pill">Last updated: {formatted_ts}</span>')
-    content.append('      <span class="bugs-meta-pill">11 Applications</span>')
+    content.append(f'      <span class="bugs-meta-pill">{len(APP_CONFIGS)} Applications</span>')
     content.append(f'      <a class="bugs-sheet-link" href="{SPREADSHEET_URL}" target="_blank" rel="noopener noreferrer">Spreadsheet: Google Sheets ↗</a>')
     content.append('    </div>')
     content.append('  </div>\n')

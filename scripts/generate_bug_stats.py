@@ -17,20 +17,14 @@ from pathlib import Path
 from typing import Dict, List
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from apps import domains
 from generate_bugs_page import APP_CONFIGS, BUGS_DIR, REPO_ROOT, categorize_status, read_issues
 
 DATA_DIR = REPO_ROOT / "_data"
 OUT_FILE = DATA_DIR / "bug_stats.json"
 
-# The homepage groups the systems into these domains, in this order.
-DOMAINS = [
-    ("Deep learning libraries", ["pytorch", "tensorflow", "jax"]),
-    ("LLM serving engines", ["vllm", "sglang"]),
-    ("Databases", ["arangodb", "postgresql"]),
-    ("Compilers", ["clang_llvm", "gcc"]),
-    ("System software", ["cronie", "openssh"]),
-]
-
+# The homepage groups the systems into these domains, in this order (bugs/apps.json).
+DOMAINS = domains()
 
 def collect_stats() -> Dict:
     """Count reports per system and per domain."""
@@ -39,7 +33,7 @@ def collect_stats() -> Dict:
     grouped = {slug for _, slugs in DOMAINS for slug in slugs}
     missing = sorted(set(configs) - grouped)
     if missing:
-        sys.exit(f"No domain for {missing}. Add each one to DOMAINS in {Path(__file__).name}.")
+        sys.exit(f"No domain for {missing}. Give each one a domain in bugs/apps.json.")
 
     totals = {"Confirmed": 0, "Fixed": 0, "Pending": 0, "Rejected": 0}
     domains: List[Dict] = []

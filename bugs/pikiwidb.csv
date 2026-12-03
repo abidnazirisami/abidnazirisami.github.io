@@ -1,0 +1,8 @@
+Reported:,5,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/OpenAtomFoundation/pikiwidb/issues/3304,Pending,,,Functional,,,SMOVE to a wrong-type destination fails with WRONGTYPE but has already removed the member from the source,Ongoing Project
+,https://github.com/OpenAtomFoundation/pikiwidb/issues/3305,Pending,,,Functional,,,PFADD with no elements on an existing HyperLogLog replies 1 and overwrites the registers with an empty string,Ongoing Project
+,https://github.com/OpenAtomFoundation/pikiwidb/issues/3306,Pending,,,Functional,,,"Every stream key looks nonexistent to the string commands, so APPEND/SETRANGE silently replace a live stream",Ongoing Project
+XINFO,https://github.com/OpenAtomFoundation/pikiwidb/issues/3308,Pending,,,Crash,,,"`XINFO` reads arguments out of bounds: one argument can crash the server, `XINFO GROUPS`/`CONSUMERS` never reply",Ongoing Project
+GEORADIUS,https://github.com/OpenAtomFoundation/pikiwidb/issues/3309,Pending,,,Crash,,,`GEORADIUS`/`GEORADIUSBYMEMBER` with a `COUNT` above `INT_MAX` abort the server (uncaught `std::out_of_range`),Ongoing Project

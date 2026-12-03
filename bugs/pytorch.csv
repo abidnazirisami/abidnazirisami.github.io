@@ -1,4 +1,4 @@
-Reported:,91,69,28,,,20,,,
+Reported:,110,80,31,,,21,,,
 ,,,,,,,,,
 api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
 torch.logcumsumexp,https://github.com/pytorch/pytorch/issues/139342,Confirmed,No,0,Inconsistent,No,,,Centaur
@@ -14,9 +14,14 @@ torch.native_channel_shuffle,https://github.com/pytorch/pytorch/issues/153231,Co
 torch.pixel_shuffle(),https://github.com/pytorch/pytorch/issues/153327,Confirmed,,,Crash,,,,Flashfuzz
 torch.to_dense(),https://github.com/pytorch/pytorch/issues/153329,Confirmed,,,Crash,,,,Flashfuzz
 torch.combinations,https://github.com/pytorch/pytorch/issues/153337,Confirmed,,,Crash,,,,Flashfuzz
-torch.dequantize,https://github.com/pytorch/pytorch/issues/153358,Confirmed,,,Inconsistent,,,,Flashfuzz
+torch.dequantize,https://github.com/pytorch/pytorch/issues/153358,Pending,,,Inconsistent,,,,Flashfuzz
 torch.aminmax,https://github.com/pytorch/pytorch/issues/153360,Confirmed,,,Inconsistent,,,,Flashfuzz
 torch.batch_norm_update_stats,https://github.com/pytorch/pytorch/issues/153967,Confirmed,,,Crash,,,,Flashfuzz
+torch.remainder,https://github.com/pytorch/pytorch/issues/153919,Confirmed,,,Crash,,,,Flashfuzz
+torch.fft.rfft,https://github.com/pytorch/pytorch/issues/174984,Confirmed,,,Functional,,,,Flashfuzz
+torch.istft,https://github.com/pytorch/pytorch/issues/174986,Confirmed,,,Functional,,,,Flashfuzz
+torch.nn.functional.embedding_bag,https://github.com/pytorch/pytorch/issues/175368,Confirmed,,,Crash,,,Confirmed by maintainers; now tracked under umbrella issue #195547,Flashfuzz
+torch.nn.functional.embedding_bag,https://github.com/pytorch/pytorch/issues/175370,Confirmed,,,Crash,,,Confirmed by maintainers; now tracked under umbrella issue #195547,Flashfuzz
 torch.nn.InstanceNorm3d,https://github.com/pytorch/pytorch/issues/136680,Confirmed,Yes,0,Inconsistent,Open,https://github.com/pytorch/pytorch/pull/136824,,Greyfox
 torch.dot,https://github.com/pytorch/pytorch/issues/138829,Confirmed,No,1,Crash,No,,,Greyfox
 torch.nn.InstanceNorm2d,https://github.com/pytorch/pytorch/issues/139140,Rejected,No,1,Crash,No,,Not a bug (dtype mismatch expected),Greyfox
@@ -49,7 +54,10 @@ torch.batch_norm,https://github.com/pytorch/pytorch/issues/153137,Fixed,,,Incons
 torch.fused_moving_avg_obs_fake_quant,https://github.com/pytorch/pytorch/issues/153310,Fixed,,,Inconsistent,,,,Flashfuzz
 lp_pool1d,https://github.com/pytorch/pytorch/issues/153312,Fixed,,,Inconsistent,,,,Flashfuzz
 torch.choose_qparams_optimized,https://github.com/pytorch/pytorch/issues/153326,Fixed,,,Crash,,,,Flashfuzz
-torch.remainder,https://github.com/pytorch/pytorch/issues/153919,Fixed,,,Crash,,,,Flashfuzz
+torch.arange,https://github.com/pytorch/pytorch/issues/153311,Fixed,,,Inconsistent,,,Closed by the reporter; listed as fixed in the FlashFuzz artifact,Flashfuzz
+torch.reshape,https://github.com/pytorch/pytorch/issues/173724,Fixed,,,Crash,,,Closed by the reporter; listed as fixed in the FlashFuzz artifact,Flashfuzz
+torch.nn.functional.scaled_dot_product_attention,https://github.com/pytorch/pytorch/issues/174939,Fixed,,,Crash,Merged,https://github.com/pytorch/pytorch/pull/175063,,Flashfuzz
+torch.isclose,https://github.com/pytorch/pytorch/issues/174985,Fixed,,,Functional,,,,Flashfuzz
 torch.acos,https://github.com/pytorch/pytorch/issues/134487,Fixed,Yes,2,Inconsistent,Merged,https://github.com/pytorch/pytorch/pull/134838,,Greyfox
 "torch.nn.ReplicationPad1d, torch.nn.ReflectionPad1d,torch.nn.ReplicationPad3d, torch.nn.ReflectionPad3d,torch.nn.ReplicationPad3d, torch.nn.ReflectionPad3d",https://github.com/pytorch/pytorch/issues/135519,Fixed,No,2,Crash,Merged,,,Greyfox
 torch.sigmoid,https://github.com/pytorch/pytorch/issues/135777,Fixed,No,2,Nan,Merged,https://github.com/pytorch/pytorch/pull/140391,,Greyfox
@@ -92,3 +100,14 @@ torch-trace;torch-trace--opus-4-8,https://github.com/pytorch/pytorch/issues/1848
 torch.unique,https://github.com/pytorch/pytorch/issues/199057,Confirmed,,,Functional,,,unique(dim=0) keeps duplicate rows when another row holds NaN,Agentic-PBT
 torch.arctanh,https://github.com/pytorch/pytorch/issues/199058,Confirmed,,,Functional,,,compiled CPU atanh loses precision to cancellation,Agentic-PBT
 torch-clamp--long,https://github.com/pytorch/pytorch/issues/195675,Confirmed,,,Functional,,,inductor silently ignores a clamp bound that eager rejects as unrepresentable,Agentic-PBT
+torch.nn.InstanceNorm2d,https://github.com/pytorch/pytorch/issues/135542,Confirmed,,,Functional,,,torch.nn.InstanceNorm2d and torch.nn.InstanceNorm3d returns nan with tensors of float16 dtype on cpu,Ongoing Project
+torch.nn.AvgPool2d,https://github.com/pytorch/pytorch/issues/147613,Confirmed,,,Functional,,,torch.nn.AvgPool2d fails with stride >= 2^31 on CUDA,Ongoing Project
+torch.matrix_exp,https://github.com/pytorch/pytorch/issues/149335,Rejected,,,Functional,,,Closed as not planned,Ongoing Project
+scatter_add,https://github.com/pytorch/pytorch/issues/203078,Pending,,,Functional,,,`scatter_add` / `scatter_reduce` on CPU write to the wrong rows when the index is expanded and self has more columns than the index,Ongoing Project
+,https://github.com/pytorch/pytorch/issues/203729,Confirmed,,,Crash,,,Growing resize_ of a CPU tensor after share_memory_() segfaults instead of raising,Ongoing Project
+,https://github.com/pytorch/pytorch/issues/203852,Pending,,,Functional,,,index_add on an integer tensor truncates a float alpha instead of raising (alpha=2.5 adds 2 * source),Ongoing Project
+,https://github.com/pytorch/pytorch/issues/204181,Pending,,,Functional,,,fill_diagonal_(wrap=True) on a non-contiguous tall matrix writes outside the view or raises after a partial write,Ongoing Project
+Tensor.new_ones,https://github.com/pytorch/pytorch/issues/204292,Confirmed,,,Functional,,,`Tensor.new_ones` / `new_full` on a sparse CSR (CSC) tensor return no values and garbage `crow_indices`,Ongoing Project
+Tensor.apply_,https://github.com/pytorch/pytorch/issues/205134,Pending,,,Functional,,,Tensor.apply_ / Tensor.map_ do not bump the version counter: backward silently uses the overwritten saved tensor,Ongoing Project
+torch.set_rng_state,https://github.com/pytorch/pytorch/issues/207738,Pending,,,Crash,,,torch.set_rng_state segfaults on a ByteTensor view with a storage offset (regression in 2.9.0),Ongoing Project
+torch.set_rng_state,https://github.com/pytorch/pytorch/issues/207739,Pending,,,Functional,,,torch.set_rng_state accepts an inconsistent mt19937 state (left = next = 624); later draws read out of bounds,Ongoing Project

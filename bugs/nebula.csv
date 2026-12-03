@@ -1,0 +1,5 @@
+Reported:,2,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/vesoft-inc/nebula/issues/6198,Pending,,,Crash,,,"graphd crashes (SIGSEGV) when a duration value is hashed: UNION, DISTINCT, GROUP BY, count(DISTINCT)",Ongoing Project
+,https://github.com/vesoft-inc/nebula/issues/6199,Pending,,,Crash,,,graphd crashes (SIGSEGV) on LOOKUP with the property on the right side of STARTS WITH or IN,Ongoing Project

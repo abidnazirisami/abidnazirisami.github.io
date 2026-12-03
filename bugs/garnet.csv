@@ -1,0 +1,8 @@
+Reported:,5,4,4,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/microsoft/garnet/issues/2249,Fixed,,,Functional,,,"An integer argument >= 2^64 returns ""ERR Protocol Error"" and closes the connection (INCRBY, PEXPIRE, LRANGE, LINDEX, …)",Ongoing Project
+,https://github.com/microsoft/garnet/issues/2264,Fixed,,,Functional,,,Multi-key PFCOUNT returns 0 when the last key given does not exist,Ongoing Project
+,https://github.com/microsoft/garnet/issues/2265,Pending,,,Functional,,,"GEOADD updating a member's position keeps the member's old TTL, so the new position is silently deleted",Ongoing Project
+,https://github.com/microsoft/garnet/issues/2266,Fixed,,,Functional,,,"BLPOP with a 0 timeout queued in MULTI never replies at EXEC, and leaves the key unusable for every client",Ongoing Project
+SUBSCRIBE,https://github.com/microsoft/garnet/issues/2312,Fixed,,,Functional,,,`SUBSCRIBE` queued in `MULTI` makes `EXEC` fail halfway and leaves the transaction's key locked for every client,Ongoing Project

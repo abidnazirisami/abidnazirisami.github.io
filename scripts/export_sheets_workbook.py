@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generate:
-1. Reported_Bugs_Complete.xlsx: Multi-sheet Excel workbook with all 11 applications + Summary tab.
+1. Reported_Bugs_Complete.xlsx: Multi-sheet Excel workbook with one tab per application in bugs/apps.json + Summary tab.
 2. scripts/google_apps_script.js: Google Apps Script that updates the active Google Sheet directly with 1 click.
 3. scripts/update_google_sheet.py: Python script to update via Google Sheets API (with credentials.json).
 """
@@ -25,20 +25,11 @@ APPS_SCRIPT_OUT = REPO_ROOT / "scripts" / "google_apps_script.js"
 # The sibling scripts are imported by name, whether this file is run or imported.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bug_titles import load_titles as load_cached_titles  # noqa: E402
+from apps import load_apps  # noqa: E402
 
-SHEET_CONFIGS = [
-    {"name": "Summary", "file": None, "category": "Overview"},
-    {"name": "PyTorch", "file": "pytorch.csv", "category": "Deep Learning"},
-    {"name": "TensorFlow", "file": "tensorflow.csv", "category": "Deep Learning"},
-    {"name": "Jax", "file": "jax.csv", "category": "Autodiff / ML"},
-    {"name": "vLLM", "file": "vllm.csv", "category": "LLM Serving"},
-    {"name": "SGLang", "file": "sglang.csv", "category": "LLM Serving"},
-    {"name": "ArangoDB", "file": "arangodb.csv", "category": "Graph Database"},
-    {"name": "cronie", "file": "cronie.csv", "category": "System Daemon"},
-    {"name": "PostgreSQL", "file": "postgresql.csv", "category": "Database Engine"},
-    {"name": "Clang_LLVM", "file": "clang_llvm.csv", "category": "Compiler / Toolchain"},
-    {"name": "GCC", "file": "gcc.csv", "category": "Compiler / Toolchain"},
-    {"name": "OpenSSH", "file": "openssh.csv", "category": "Security / Network"},
+# One tab per application in bugs/apps.json, after the summary tab.
+SHEET_CONFIGS = [{"name": "Summary", "file": None, "category": "Overview"}] + [
+    {"name": app["sheet"], "file": app["file"], "category": app["category"]} for app in load_apps()
 ]
 
 STATUS_NORMALIZE = {
@@ -242,7 +233,7 @@ def build_excel_workbook(cached_titles: Dict[str, str]) -> None:
     tot_conf_fix_pct = f"{((tot_conf + tot_fix) / tot_total * 100):.1f}%" if tot_total else "0%"
     summary_sheet.append([
         "Total",
-        "Across 11 Applications",
+        f"Across {len(SHEET_CONFIGS) - 1} Applications",
         tot_total,
         tot_conf,
         tot_fix,
@@ -269,7 +260,7 @@ def build_excel_workbook(cached_titles: Dict[str, str]) -> None:
         summary_sheet.column_dimensions[col_letter].width = max(max_len + 4, 15)
 
     wb.save(EXCEL_OUT)
-    print(f"Saved complete workbook with 11 application tabs to {EXCEL_OUT}")
+    print(f"Saved complete workbook with {len(SHEET_CONFIGS) - 1} application tabs to {EXCEL_OUT}")
 
 
 def build_apps_script(cached_titles: Dict[str, str]) -> None:
@@ -307,8 +298,11 @@ def build_apps_script(cached_titles: Dict[str, str]) -> None:
 
         sheet_data[cfg["name"]] = table
 
+    n_apps = len(sheet_data)
+    n_bugs = sum(len(t) - 3 for t in sheet_data.values())
+
     js_code = f"""/**
- * Google Apps Script to update your Google Sheet with all 323 reported bugs across all 11 applications.
+ * Google Apps Script to update your Google Sheet with all {n_bugs} reported bugs across all {n_apps} applications.
  *
  * HOW TO USE (Takes 30 seconds):
  * 1. Open your Google Sheet: https://docs.google.com/spreadsheets/d/1r03ajIybbPeLBqHdxbD54Qghwoy8NjL2weeh89vX7wM/edit
@@ -316,7 +310,7 @@ def build_apps_script(cached_titles: Dict[str, str]) -> None:
  * 3. Replace all text in Code.gs with this entire script.
  * 4. Click the "Save" icon (Floppy disk), then click "Run".
  * 5. Grant permissions if prompted.
- * 6. Switch back to your Google Sheet — all 11 application sheets will be instantly created/updated with formatted rows!
+ * 6. Switch back to your Google Sheet — all {n_apps} application sheets will be instantly created/updated with formatted rows!
  */
 
 const BUG_SHEETS_DATA = {json.dumps(sheet_data, ensure_ascii=False, indent=2)};
@@ -356,7 +350,7 @@ function updateReportedBugs() {{
     }}
   }}
 
-  SpreadsheetApp.getUi().alert("Successfully updated all 11 application tabs with 323 reported bugs!");
+  SpreadsheetApp.getUi().alert("Successfully updated all {n_apps} application tabs with {n_bugs} reported bugs!");
 }}
 """
     APPS_SCRIPT_OUT.write_text(js_code, encoding="utf-8")

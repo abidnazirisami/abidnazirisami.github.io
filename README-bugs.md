@@ -33,7 +33,21 @@ The Reported Bugs section of the homepage reads `_data/bug_stats.json`, which ho
 
     python3 scripts/generate_bug_stats.py
 
-A new application also needs a domain in `DOMAINS` in `scripts/generate_bug_stats.py`.
+The applications, their names, categories and homepage domains are listed in `bugs/apps.json`, which every bug script reads. An entry whose CSV does not exist yet is skipped. To add an application, add an entry there and create its CSV.
+
+Add New GitHub Issues
+---------------------
+
+To add the issues that `jiren-the-gray` opened on GitHub and that the site does not list yet:
+
+    python3 scripts/sync_github_issues.py --dry-run   # list what would be added
+    python3 scripts/sync_github_issues.py             # add them and regenerate the page
+
+An issue counts as listed when its link appears in any CSV under `bugs/`. Each new issue is appended to the CSV of its application. A repository that `bugs/apps.json` does not list gets a new entry in the domain "Other systems"; give it a proper name, category and domain afterwards. The `tool` column gets the project named in the issue (Agentic-PBT, Centaur, FlashFuzz, Greyfox or RBFuzzer), or `Ongoing Project` when the issue names none. Status: open is Pending (Confirmed with a `triaged`, `accepted` or `confirmed` label), closed as completed is Fixed, closed as not planned or duplicate is Rejected. An issue that `jiren-the-gray` closed itself is listed in the output but not added.
+
+The script changes only new rows. A status change of a listed issue still goes in `bugs/status_updates.csv` or the CSV. `split_rq3_bugs.py` keeps the added rows, and replaces an `Ongoing Project` row when `rq3_bugs_reported.csv` lists the same link.
+
+A token is optional; the script uses the first `GITHUB_TOKEN` that GitHub accepts, from `--token`, `.env` or the environment, in that order. Without one, GitHub allows 60 requests an hour, and the script spends one per closed issue on its first run (answers are cached in `bugs_data/closed_by.json`). Pass `--user` for another account.
 
 Fetch GitHub Issue Details
 --------------------------

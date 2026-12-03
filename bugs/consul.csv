@@ -1,0 +1,5 @@
+Reported:,2,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/hashicorp/consul/issues/24231,Pending,,,Functional,,,"agent: a refused check re-registration (500) removes the existing check, so a failing instance becomes passing and its sessions and locks are lost",Ongoing Project
+,https://github.com/hashicorp/consul/issues/24232,Pending,,,Functional,,,state: destroying one session sets the session check of its name critical and destroys other live sessions with the same name,Ongoing Project

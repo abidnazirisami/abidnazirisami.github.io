@@ -2,7 +2,7 @@
 layout: page
 title: Reported Bugs
 permalink: /bugs/
-last_updated: "2026-11-14T00:18:33+00:00"
+last_updated: "2026-12-03T12:49:30+00:00"
 wide: true
 hide_title: true
 back_url: /#reported-bugs
@@ -12,10 +12,10 @@ back_label: Back to homepage
 <div class="bugs-dashboard">
   <div class="bugs-hero-banner">
     <h1 class="bugs-hero-title">Reported Bugs</h1>
-    <p class="bugs-hero-subtitle">A list of <strong>323 bugs and issues</strong> reported across <strong>11 open-source applications</strong> spanning deep learning frameworks (PyTorch, TensorFlow, JAX), LLM serving engines (vLLM, SGLang), databases (ArangoDB, PostgreSQL), compilers (Clang/LLVM, GCC), and system utilities (cronie, OpenSSH). <strong>73.1%</strong> have been confirmed or fixed upstream.</p>
+    <p class="bugs-hero-subtitle">A list of <strong>436 bugs and issues</strong> reported across <strong>30 open-source applications</strong> in 9 domains: deep learning libraries, LLM serving engines, databases, compilers, system software, key-value stores, cloud infrastructure, authorization engines, and data and scientific libraries. <strong>65.1%</strong> have been confirmed or fixed upstream.</p>
     <div class="bugs-hero-meta">
-      <span class="bugs-meta-pill">Last updated: 2026-11-14 00:18:33 UTC</span>
-      <span class="bugs-meta-pill">11 Applications</span>
+      <span class="bugs-meta-pill">Last updated: 2026-12-03 12:49:30 UTC</span>
+      <span class="bugs-meta-pill">30 Applications</span>
       <a class="bugs-sheet-link" href="https://docs.google.com/spreadsheets/d/1r03ajIybbPeLBqHdxbD54Qghwoy8NjL2weeh89vX7wM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Spreadsheet: Google Sheets ↗</a>
     </div>
   </div>
@@ -25,20 +25,20 @@ back_label: Back to homepage
     <div class="kpi-header">
       <span class="kpi-label">Total Reported</span>
     </div>
-    <div class="kpi-number">323</div>
+    <div class="kpi-number">436</div>
     <div class="kpi-total-sub">
       <span class="kpi-total-item"><strong>11</strong> applications</span>
       <span class="kpi-total-divider"></span>
-      <span class="kpi-total-item"><strong>73.1%</strong> confirmed or fixed</span>
+      <span class="kpi-total-item"><strong>65.1%</strong> confirmed or fixed</span>
     </div>
   </div>
   <div class="bugs-kpi-card kpi-confirmed-card">
     <div class="kpi-header">
       <span class="kpi-label">Confirmed (Awaiting Fix)</span>
     </div>
-    <div class="kpi-number">154</div>
+    <div class="kpi-number">166</div>
     <div class="kpi-sub">
-      <span class="kpi-badge kpi-badge-confirmed">47.7%</span>
+      <span class="kpi-badge kpi-badge-confirmed">38.1%</span>
       <span>Triaged by maintainers</span>
     </div>
   </div>
@@ -46,9 +46,9 @@ back_label: Back to homepage
     <div class="kpi-header">
       <span class="kpi-label">Fixed Upstream</span>
     </div>
-    <div class="kpi-number">82</div>
+    <div class="kpi-number">118</div>
     <div class="kpi-sub">
-      <span class="kpi-badge kpi-badge-fixed">25.4%</span>
+      <span class="kpi-badge kpi-badge-fixed">27.1%</span>
       <span>Patched in releases</span>
     </div>
   </div>
@@ -56,9 +56,9 @@ back_label: Back to homepage
     <div class="kpi-header">
       <span class="kpi-label">Under Review</span>
     </div>
-    <div class="kpi-number">54</div>
+    <div class="kpi-number">115</div>
     <div class="kpi-sub">
-      <span class="kpi-badge kpi-badge-pending">16.7%</span>
+      <span class="kpi-badge kpi-badge-pending">26.4%</span>
       <span>Awaiting maintainer triage</span>
     </div>
   </div>
@@ -66,9 +66,9 @@ back_label: Back to homepage
     <div class="kpi-header">
       <span class="kpi-label">Rejected</span>
     </div>
-    <div class="kpi-number">33</div>
+    <div class="kpi-number">37</div>
     <div class="kpi-sub">
-      <span class="kpi-badge kpi-badge-rejected">10.2%</span>
+      <span class="kpi-badge kpi-badge-rejected">8.5%</span>
       <span>Closed as invalid or duplicate</span>
     </div>
   </div>
@@ -87,40 +87,40 @@ back_label: Back to homepage
       </div>
     </div>
     <div class="apps-bar-list">
-      <div class="app-bar-row" title="PyTorch: 41 Confirmed (Awaiting Fix), 28 Fixed, 2 Pending, 20 Rejected (91 total)" role="button" tabindex="0" onclick="toggleAppAccordion('pytorch')">
+      <div class="app-bar-row" title="PyTorch: 49 Confirmed (Awaiting Fix), 31 Fixed, 9 Pending, 21 Rejected (110 total)" role="button" tabindex="0" onclick="toggleAppAccordion('pytorch')">
         <div class="app-bar-info">
           <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PyTorch"><path d="M12.5 2.5C12.5 2.5 7.5 7.5 7.5 13.5C7.5 16.8 9.7 19.5 12.5 19.5C15.3 19.5 17.5 16.8 17.5 13.5C17.5 7.5 12.5 2.5 12.5 2.5Z" fill="#EE4C2C"/><circle cx="16.5" cy="7.5" r="1.8" fill="#EE4C2C"/></svg> <strong>PyTorch</strong> <span class="app-bar-domain">Deep Learning</span></span>
-          <span class="app-bar-total">91 bugs</span>
+          <span class="app-bar-total">110 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 45.05%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 30.77%;"></div>
-          <div class="bar-segment seg-pending" style="width: 2.20%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 21.98%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 44.55%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 28.18%;"></div>
+          <div class="bar-segment seg-pending" style="width: 8.18%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 19.09%;"></div>
         </div>
       </div>
-      <div class="app-bar-row" title="TensorFlow: 38 Confirmed (Awaiting Fix), 12 Fixed, 3 Pending, 8 Rejected (61 total)" role="button" tabindex="0" onclick="toggleAppAccordion('tensorflow')">
+      <div class="app-bar-row" title="TensorFlow: 42 Confirmed (Awaiting Fix), 8 Fixed, 3 Pending, 8 Rejected (61 total)" role="button" tabindex="0" onclick="toggleAppAccordion('tensorflow')">
         <div class="app-bar-info">
           <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TensorFlow"><path d="M12 2L3 7.2V17.5L7.5 15V9.8L12 7.2L16.5 9.8V15L21 17.5V7.2L12 2Z" fill="#FF6F00"/><path d="M10 10.5V22L14 22V10.5L12 9.3L10 10.5Z" fill="#FFA000"/></svg> <strong>TensorFlow</strong> <span class="app-bar-domain">Deep Learning</span></span>
           <span class="app-bar-total">61 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 41.76%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 13.19%;"></div>
-          <div class="bar-segment seg-pending" style="width: 3.30%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 8.79%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 38.18%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 7.27%;"></div>
+          <div class="bar-segment seg-pending" style="width: 2.73%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 7.27%;"></div>
         </div>
       </div>
-      <div class="app-bar-row" title="JAX: 17 Confirmed (Awaiting Fix), 17 Fixed, 2 Pending, 2 Rejected (38 total)" role="button" tabindex="0" onclick="toggleAppAccordion('jax')">
+      <div class="app-bar-row" title="JAX: 17 Confirmed (Awaiting Fix), 23 Fixed, 3 Pending, 3 Rejected (46 total)" role="button" tabindex="0" onclick="toggleAppAccordion('jax')">
         <div class="app-bar-info">
           <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="JAX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E8F0FE"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#1A73E8" text-anchor="middle" letter-spacing="-0.02em">JAX</text></svg> <strong>JAX</strong> <span class="app-bar-domain">Autodiff / ML</span></span>
-          <span class="app-bar-total">38 bugs</span>
+          <span class="app-bar-total">46 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 18.68%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 18.68%;"></div>
-          <div class="bar-segment seg-pending" style="width: 2.20%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 2.20%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 15.45%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 20.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 2.73%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 2.73%;"></div>
         </div>
       </div>
       <div class="app-bar-row" title="vLLM: 20 Confirmed (Awaiting Fix), 9 Fixed, 5 Pending, 0 Rejected (34 total)" role="button" tabindex="0" onclick="toggleAppAccordion('vllm')">
@@ -129,9 +129,9 @@ back_label: Back to homepage
           <span class="app-bar-total">34 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 21.98%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 9.89%;"></div>
-          <div class="bar-segment seg-pending" style="width: 5.49%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 18.18%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 8.18%;"></div>
+          <div class="bar-segment seg-pending" style="width: 4.55%;"></div>
           <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
         </div>
       </div>
@@ -141,10 +141,10 @@ back_label: Back to homepage
           <span class="app-bar-total">33 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 17.58%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 1.10%;"></div>
-          <div class="bar-segment seg-pending" style="width: 16.48%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 1.10%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 14.55%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 13.64%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.91%;"></div>
         </div>
       </div>
       <div class="app-bar-row" title="ArangoDB: 1 Confirmed (Awaiting Fix), 10 Fixed, 12 Pending, 1 Rejected (24 total)" role="button" tabindex="0" onclick="toggleAppAccordion('arangodb')">
@@ -153,10 +153,10 @@ back_label: Back to homepage
           <span class="app-bar-total">24 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 1.10%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 10.99%;"></div>
-          <div class="bar-segment seg-pending" style="width: 13.19%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 1.10%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 9.09%;"></div>
+          <div class="bar-segment seg-pending" style="width: 10.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.91%;"></div>
         </div>
       </div>
       <div class="app-bar-row" title="cronie: 12 Confirmed (Awaiting Fix), 1 Fixed, 0 Pending, 0 Rejected (13 total)" role="button" tabindex="0" onclick="toggleAppAccordion('cronie')">
@@ -165,8 +165,8 @@ back_label: Back to homepage
           <span class="app-bar-total">13 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 13.19%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 1.10%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 10.91%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
           <div class="bar-segment seg-pending" style="width: 0.00%;"></div>
           <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
         </div>
@@ -178,8 +178,20 @@ back_label: Back to homepage
         </div>
         <div class="app-bar-track">
           <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 2.20%;"></div>
-          <div class="bar-segment seg-pending" style="width: 8.79%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-pending" style="width: 7.27%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Pillow: 0 Confirmed (Awaiting Fix), 7 Fixed, 3 Pending, 0 Rejected (10 total)" role="button" tabindex="0" onclick="toggleAppAccordion('pillow')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Pillow"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">PIL</text></svg> <strong>Pillow</strong> <span class="app-bar-domain">Imaging Library</span></span>
+          <span class="app-bar-total">10 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 6.36%;"></div>
+          <div class="bar-segment seg-pending" style="width: 2.73%;"></div>
           <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
         </div>
       </div>
@@ -189,9 +201,69 @@ back_label: Back to homepage
           <span class="app-bar-total">9 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 6.59%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 1.10%;"></div>
-          <div class="bar-segment seg-pending" style="width: 2.20%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 5.45%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Azurite: 0 Confirmed (Awaiting Fix), 0 Fixed, 8 Pending, 0 Rejected (8 total)" role="button" tabindex="0" onclick="toggleAppAccordion('azurite')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Azurite"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">AZU</text></svg> <strong>Azurite</strong> <span class="app-bar-domain">Cloud Storage Emulator</span></span>
+          <span class="app-bar-total">8 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 7.27%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Polars: 0 Confirmed (Awaiting Fix), 4 Fixed, 4 Pending, 0 Rejected (8 total)" role="button" tabindex="0" onclick="toggleAppAccordion('polars')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Polars"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">POL</text></svg> <strong>Polars</strong> <span class="app-bar-domain">DataFrame Library</span></span>
+          <span class="app-bar-total">8 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-pending" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Kubernetes: 0 Confirmed (Awaiting Fix), 0 Fixed, 7 Pending, 0 Rejected (7 total)" role="button" tabindex="0" onclick="toggleAppAccordion('kubernetes')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kubernetes"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KUB</text></svg> <strong>Kubernetes</strong> <span class="app-bar-domain">Container Orchestration</span></span>
+          <span class="app-bar-total">7 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 6.36%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="NetworkX: 0 Confirmed (Awaiting Fix), 4 Fixed, 1 Pending, 2 Rejected (7 total)" role="button" tabindex="0" onclick="toggleAppAccordion('networkx')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NetworkX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NET</text></svg> <strong>NetworkX</strong> <span class="app-bar-domain">Graph Library</span></span>
+          <span class="app-bar-total">7 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 1.82%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Meilisearch: 0 Confirmed (Awaiting Fix), 0 Fixed, 6 Pending, 0 Rejected (6 total)" role="button" tabindex="0" onclick="toggleAppAccordion('meilisearch')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Meilisearch"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">MEI</text></svg> <strong>Meilisearch</strong> <span class="app-bar-domain">Search Engine</span></span>
+          <span class="app-bar-total">6 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 5.45%;"></div>
           <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
         </div>
       </div>
@@ -201,10 +273,10 @@ back_label: Back to homepage
           <span class="app-bar-total">5 bugs</span>
         </div>
         <div class="app-bar-track">
-          <div class="bar-segment seg-confirmed" style="width: 3.30%;"></div>
+          <div class="bar-segment seg-confirmed" style="width: 2.73%;"></div>
           <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
-          <div class="bar-segment seg-pending" style="width: 1.10%;"></div>
-          <div class="bar-segment seg-rejected" style="width: 1.10%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.91%;"></div>
         </div>
       </div>
       <div class="app-bar-row" title="OpenSSH: 0 Confirmed (Awaiting Fix), 1 Fixed, 4 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('openssh')">
@@ -214,8 +286,164 @@ back_label: Back to homepage
         </div>
         <div class="app-bar-track">
           <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
-          <div class="bar-segment seg-fixed" style="width: 1.10%;"></div>
-          <div class="bar-segment seg-pending" style="width: 4.40%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="KeyDB: 0 Confirmed (Awaiting Fix), 0 Fixed, 5 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('keydb')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="KeyDB"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KEY</text></svg> <strong>KeyDB</strong> <span class="app-bar-domain">Key-Value Store</span></span>
+          <span class="app-bar-total">5 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 4.55%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Kvrocks: 0 Confirmed (Awaiting Fix), 4 Fixed, 1 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('kvrocks')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kvrocks"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KVR</text></svg> <strong>Kvrocks</strong> <span class="app-bar-domain">Key-Value Store</span></span>
+          <span class="app-bar-total">5 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="PikiwiDB: 0 Confirmed (Awaiting Fix), 0 Fixed, 5 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('pikiwidb')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PikiwiDB"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">PIK</text></svg> <strong>PikiwiDB</strong> <span class="app-bar-domain">Key-Value Store</span></span>
+          <span class="app-bar-total">5 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 4.55%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Garnet: 0 Confirmed (Awaiting Fix), 4 Fixed, 1 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('garnet')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Garnet"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">GAR</text></svg> <strong>Garnet</strong> <span class="app-bar-domain">Key-Value Store</span></span>
+          <span class="app-bar-total">5 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 3.64%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="NATS Server: 0 Confirmed (Awaiting Fix), 3 Fixed, 2 Pending, 0 Rejected (5 total)" role="button" tabindex="0" onclick="toggleAppAccordion('nats')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NATS Server"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NAT</text></svg> <strong>NATS Server</strong> <span class="app-bar-domain">Message Broker</span></span>
+          <span class="app-bar-total">5 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 2.73%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Dragonfly: 0 Confirmed (Awaiting Fix), 3 Fixed, 0 Pending, 0 Rejected (3 total)" role="button" tabindex="0" onclick="toggleAppAccordion('dragonfly')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Dragonfly"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">DRA</text></svg> <strong>Dragonfly</strong> <span class="app-bar-domain">Key-Value Store</span></span>
+          <span class="app-bar-total">3 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 2.73%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Cedar: 0 Confirmed (Awaiting Fix), 1 Fixed, 2 Pending, 0 Rejected (3 total)" role="button" tabindex="0" onclick="toggleAppAccordion('cedar')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cedar"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">CED</text></svg> <strong>Cedar</strong> <span class="app-bar-domain">Authorization Policy</span></span>
+          <span class="app-bar-total">3 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="NebulaGraph: 0 Confirmed (Awaiting Fix), 0 Fixed, 2 Pending, 0 Rejected (2 total)" role="button" tabindex="0" onclick="toggleAppAccordion('nebula')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NebulaGraph"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NEB</text></svg> <strong>NebulaGraph</strong> <span class="app-bar-domain">Graph Database</span></span>
+          <span class="app-bar-total">2 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Consul: 0 Confirmed (Awaiting Fix), 0 Fixed, 2 Pending, 0 Rejected (2 total)" role="button" tabindex="0" onclick="toggleAppAccordion('consul')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Consul"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">CON</text></svg> <strong>Consul</strong> <span class="app-bar-domain">Service Discovery</span></span>
+          <span class="app-bar-total">2 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="SymPy: 0 Confirmed (Awaiting Fix), 0 Fixed, 2 Pending, 0 Rejected (2 total)" role="button" tabindex="0" onclick="toggleAppAccordion('sympy')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SymPy"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">SYM</text></svg> <strong>SymPy</strong> <span class="app-bar-domain">Computer Algebra</span></span>
+          <span class="app-bar-total">2 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 1.82%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="EMQX: 0 Confirmed (Awaiting Fix), 1 Fixed, 0 Pending, 0 Rejected (1 total)" role="button" tabindex="0" onclick="toggleAppAccordion('emqx')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="EMQX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">EMQ</text></svg> <strong>EMQX</strong> <span class="app-bar-domain">MQTT Broker</span></span>
+          <span class="app-bar-total">1 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="OpenFGA: 0 Confirmed (Awaiting Fix), 0 Fixed, 1 Pending, 0 Rejected (1 total)" role="button" tabindex="0" onclick="toggleAppAccordion('openfga')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="OpenFGA"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">OPE</text></svg> <strong>OpenFGA</strong> <span class="app-bar-domain">Authorization Service</span></span>
+          <span class="app-bar-total">1 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
+          <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
+        </div>
+      </div>
+      <div class="app-bar-row" title="Shapely: 0 Confirmed (Awaiting Fix), 0 Fixed, 1 Pending, 0 Rejected (1 total)" role="button" tabindex="0" onclick="toggleAppAccordion('shapely')">
+        <div class="app-bar-info">
+          <span class="app-bar-name"><svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Shapely"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">SHA</text></svg> <strong>Shapely</strong> <span class="app-bar-domain">Geometry Library</span></span>
+          <span class="app-bar-total">1 bugs</span>
+        </div>
+        <div class="app-bar-track">
+          <div class="bar-segment seg-confirmed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-fixed" style="width: 0.00%;"></div>
+          <div class="bar-segment seg-pending" style="width: 0.91%;"></div>
           <div class="bar-segment seg-rejected" style="width: 0.00%;"></div>
         </div>
       </div>
@@ -224,27 +452,27 @@ back_label: Back to homepage
   <div class="bugs-chart-card">
     <div class="chart-card-header">
       <h3 class="chart-card-title">Resolution Status</h3>
-      <span class="kpi-badge kpi-badge-confirmed">73.1% Confirmed + Fixed</span>
+      <span class="kpi-badge kpi-badge-confirmed">65.1% Confirmed + Fixed</span>
     </div>
     <div class="donut-chart-container">
       <canvas id="statusDonutChart" width="220" height="220" style="max-height: 220px;"></canvas>
       <div class="donut-center-stat">
-        <div class="donut-center-number">236</div>
+        <div class="donut-center-number">284</div>
         <div class="donut-center-label">Confirmed &amp; Fixed</div>
       </div>
     </div>
     <div class="status-stat-pills">
-      <div class="status-stat-item stat-item-confirmed"><span title="Confirmed (Awaiting Fix)">Awaiting Fix</span> <strong>154 (47.7%)</strong></div>
-      <div class="status-stat-item stat-item-fixed"><span>Fixed</span> <strong>82 (25.4%)</strong></div>
-      <div class="status-stat-item stat-item-pending"><span>Pending</span> <strong>54 (16.7%)</strong></div>
-      <div class="status-stat-item stat-item-rejected"><span>Rejected</span> <strong>33 (10.2%)</strong></div>
+      <div class="status-stat-item stat-item-confirmed"><span title="Confirmed (Awaiting Fix)">Awaiting Fix</span> <strong>166 (38.1%)</strong></div>
+      <div class="status-stat-item stat-item-fixed"><span>Fixed</span> <strong>118 (27.1%)</strong></div>
+      <div class="status-stat-item stat-item-pending"><span>Pending</span> <strong>115 (26.4%)</strong></div>
+      <div class="status-stat-item stat-item-rejected"><span>Rejected</span> <strong>37 (8.5%)</strong></div>
     </div>
     <div class="bug-types-cloud">
       <div class="bug-types-title">Classification by Bug Type</div>
       <div class="bug-types-tags">
-        <span class="bug-type-tag">Functional <span class="bug-type-count">158</span></span>
-        <span class="bug-type-tag">Crash <span class="bug-type-count">88</span></span>
-        <span class="bug-type-tag">Inconsistent <span class="bug-type-count">46</span></span>
+        <span class="bug-type-tag">Functional <span class="bug-type-count">255</span></span>
+        <span class="bug-type-tag">Crash <span class="bug-type-count">103</span></span>
+        <span class="bug-type-tag">Inconsistent <span class="bug-type-count">47</span></span>
         <span class="bug-type-tag">False positive <span class="bug-type-count">22</span></span>
         <span class="bug-type-tag">Overflow <span class="bug-type-count">3</span></span>
         <span class="bug-type-tag">Silent <span class="bug-type-count">2</span></span>
@@ -262,16 +490,16 @@ back_label: Back to homepage
     <input type="text" id="bugSearchInput" class="bugs-search-input" placeholder="Search by API, keyword, or title..." aria-label="Search bugs">
   </div>
   <div class="bugs-filter-group">
-    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (323)</button>
-    <button type="button" class="filter-btn" data-filter="Confirmed" aria-pressed="false"><span class="filter-dot dot-confirmed"></span>Confirmed (Awaiting Fix) (154)</button>
-    <button type="button" class="filter-btn" data-filter="Fixed" aria-pressed="false"><span class="filter-dot dot-fixed"></span>Fixed (82)</button>
-    <button type="button" class="filter-btn" data-filter="Pending" aria-pressed="false"><span class="filter-dot dot-pending"></span>Pending (54)</button>
-    <button type="button" class="filter-btn" data-filter="Rejected" aria-pressed="false"><span class="filter-dot dot-rejected"></span>Rejected (33)</button>
+    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (436)</button>
+    <button type="button" class="filter-btn" data-filter="Confirmed" aria-pressed="false"><span class="filter-dot dot-confirmed"></span>Confirmed (Awaiting Fix) (166)</button>
+    <button type="button" class="filter-btn" data-filter="Fixed" aria-pressed="false"><span class="filter-dot dot-fixed"></span>Fixed (118)</button>
+    <button type="button" class="filter-btn" data-filter="Pending" aria-pressed="false"><span class="filter-dot dot-pending"></span>Pending (115)</button>
+    <button type="button" class="filter-btn" data-filter="Rejected" aria-pressed="false"><span class="filter-dot dot-rejected"></span>Rejected (37)</button>
   </div>
   <div class="bugs-action-group">
     <button type="button" class="action-btn" id="expandAllBtn">Expand All</button>
     <button type="button" class="action-btn" id="collapseAllBtn">Collapse All</button>
-    <span class="bugs-visible-count">Showing <strong id="visibleCount">323</strong> of 323</span>
+    <span class="bugs-visible-count">Showing <strong id="visibleCount">436</strong> of 436</span>
   </div>
 </div>
 <div id="noBugsMessage" class="no-bugs-found">No reported bugs matched your filter or search query.</div>
@@ -284,14 +512,14 @@ back_label: Back to homepage
       <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PyTorch"><path d="M12.5 2.5C12.5 2.5 7.5 7.5 7.5 13.5C7.5 16.8 9.7 19.5 12.5 19.5C15.3 19.5 17.5 16.8 17.5 13.5C17.5 7.5 12.5 2.5 12.5 2.5Z" fill="#EE4C2C"/><circle cx="16.5" cy="7.5" r="1.8" fill="#EE4C2C"/></svg>
       <span class="app-name-text">PyTorch</span>
       <span class="app-domain-pill">Deep Learning</span>
-      <span class="app-count-badge">91 bugs</span>
+      <span class="app-count-badge">110 bugs</span>
     </div>
     <div class="app-summary-right">
       <div class="app-pills-row">
-        <span class="mini-status-pill mini-confirmed">41 Confirmed (Awaiting Fix)</span>
-        <span class="mini-status-pill mini-fixed">28 Fixed</span>
-        <span class="mini-status-pill mini-pending">2 Pending</span>
-        <span class="mini-status-pill mini-rejected">20 Rejected</span>
+        <span class="mini-status-pill mini-confirmed">49 Confirmed (Awaiting Fix)</span>
+        <span class="mini-status-pill mini-fixed">31 Fixed</span>
+        <span class="mini-status-pill mini-pending">9 Pending</span>
+        <span class="mini-status-pill mini-rejected">21 Rejected</span>
       </div>
       <span class="app-chevron-icon" aria-hidden="true">▼</span>
     </div>
@@ -483,10 +711,10 @@ back_label: Back to homepage
           <a href="https://github.com/pytorch/pytorch/issues/153337" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153337 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Confirmed" data-search="torch.dequantize torch.dequantize result inconsistent on cpu and gpu inconsistent flashfuzz https://github.com/pytorch/pytorch/issues/153358  confirmed">
+      <div class="bug-card-row" data-status="Pending" data-search="torch.dequantize torch.dequantize result inconsistent on cpu and gpu inconsistent flashfuzz https://github.com/pytorch/pytorch/issues/153358  pending">
         <div class="bug-row-main">
           <div class="bug-row-tags">
-            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
             <span class="bug-api-code">torch.dequantize</span>
             <span class="bug-type-pill">Inconsistent</span>
             <span class="bug-tool-pill">Flashfuzz</span>
@@ -523,6 +751,76 @@ back_label: Back to homepage
         </div>
         <div class="bug-row-actions">
           <a href="https://github.com/pytorch/pytorch/issues/153967" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153967 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.remainder fpe  in `torch.remainder` crash flashfuzz https://github.com/pytorch/pytorch/issues/153919  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.remainder</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">FPE  in `torch.remainder`</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/153919" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153919 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.fft.rfft `torch.fft.rfft` errors out with mkl fft error when given an empty tensor functional flashfuzz https://github.com/pytorch/pytorch/issues/174984  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.fft.rfft</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`torch.fft.rfft` errors out with MKL FFT error when given an empty tensor</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/174984" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #174984 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.istft `torch.istft` returns an unhelpful internal error functional flashfuzz https://github.com/pytorch/pytorch/issues/174986  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.istft</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`torch.istft` returns an unhelpful internal error</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/174986" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #174986 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.nn.functional.embedding_bag `f.embedding_bag` segfaults when intermediate offsets exceed indices length crash flashfuzz https://github.com/pytorch/pytorch/issues/175368  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.nn.functional.embedding_bag</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`F.embedding_bag` segfaults when intermediate offsets exceed indices length</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/175368" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #175368 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.nn.functional.embedding_bag `f.embedding_bag` segfaults with float64 weight and empty offsets crash flashfuzz https://github.com/pytorch/pytorch/issues/175370  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.nn.functional.embedding_bag</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`F.embedding_bag` segfaults with float64 weight and empty offsets</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/175370" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #175370 ↗</a>
         </div>
       </div>
       <div class="bug-card-row" data-status="Confirmed" data-search="torch.nn.instancenorm3d torch.nn.instancenorm3d producing inconsistent output for float16 tensors on cpu and gpu inconsistent greyfox https://github.com/pytorch/pytorch/issues/136680 https://github.com/pytorch/pytorch/pull/136824 confirmed">
@@ -985,18 +1283,61 @@ back_label: Back to homepage
           <a href="https://github.com/pytorch/pytorch/issues/153326" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153326 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Fixed" data-search="torch.remainder fpe  in `torch.remainder` crash flashfuzz https://github.com/pytorch/pytorch/issues/153919  fixed">
+      <div class="bug-card-row" data-status="Fixed" data-search="torch.arange inconsistent behavior in torch.arange() between cpu and gpu with small negative epsilon values inconsistent flashfuzz https://github.com/pytorch/pytorch/issues/153311  fixed">
         <div class="bug-row-main">
           <div class="bug-row-tags">
             <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
-            <span class="bug-api-code">torch.remainder</span>
+            <span class="bug-api-code">torch.arange</span>
+            <span class="bug-type-pill">Inconsistent</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">Inconsistent behavior in torch.arange() between CPU and GPU with small negative epsilon values</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/153311" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153311 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="torch.reshape `torch.reshape` crashes with a large and negative input crash flashfuzz https://github.com/pytorch/pytorch/issues/173724  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">torch.reshape</span>
             <span class="bug-type-pill">Crash</span>
             <span class="bug-tool-pill">Flashfuzz</span>
           </div>
-          <div class="bug-title-text">FPE  in `torch.remainder`</div>
+          <div class="bug-title-text">`torch.reshape` crashes with a large and negative input</div>
         </div>
         <div class="bug-row-actions">
-          <a href="https://github.com/pytorch/pytorch/issues/153919" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #153919 ↗</a>
+          <a href="https://github.com/pytorch/pytorch/issues/173724" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #173724 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="torch.nn.functional.scaled_dot_product_attention `torch.nn.functional.scaled_dot_product_attention` crashes with a segmentation fault when given zero-sized tensors with specific dimension patterns crash flashfuzz https://github.com/pytorch/pytorch/issues/174939 https://github.com/pytorch/pytorch/pull/175063 fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">torch.nn.functional.scaled_dot_product_attention</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`torch.nn.functional.scaled_dot_product_attention` crashes with a segmentation fault when given zero-sized tensors with specific dimension patterns</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/174939" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #174939 ↗</a>
+          <a href="https://github.com/pytorch/pytorch/pull/175063" target="_blank" rel="noopener noreferrer" class="bug-pr-btn" title="View associated Pull Request">PR #175063 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="torch.isclose `torch.isclose` fails with a broadcast when comparing with `equal_nan=true`. functional flashfuzz https://github.com/pytorch/pytorch/issues/174985  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">torch.isclose</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Flashfuzz</span>
+          </div>
+          <div class="bug-title-text">`torch.isclose` fails with a broadcast when comparing with `equal_nan=True`.</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/174985" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #174985 ↗</a>
         </div>
       </div>
       <div class="bug-card-row" data-status="Fixed" data-search="torch.acos torch.acos produces different values using cpu and cuda for input with torch.complex128 dtype inconsistent greyfox https://github.com/pytorch/pytorch/issues/134487 https://github.com/pytorch/pytorch/pull/134838 fixed">
@@ -1594,6 +1935,157 @@ back_label: Back to homepage
           <a href="https://github.com/pytorch/pytorch/issues/195675" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #195675 ↗</a>
         </div>
       </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.nn.instancenorm2d torch.nn.instancenorm2d and torch.nn.instancenorm3d returns nan with tensors of float16 dtype on cpu functional ongoing project https://github.com/pytorch/pytorch/issues/135542  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.nn.InstanceNorm2d</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">torch.nn.InstanceNorm2d and torch.nn.InstanceNorm3d returns nan with tensors of float16 dtype on cpu</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/135542" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #135542 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="torch.nn.avgpool2d torch.nn.avgpool2d fails with stride &gt;= 2^31 on cuda functional ongoing project https://github.com/pytorch/pytorch/issues/147613  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">torch.nn.AvgPool2d</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">torch.nn.AvgPool2d fails with stride &gt;= 2^31 on CUDA</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/147613" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #147613 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Rejected" data-search="torch.matrix_exp torch.matrix_exp gets stuck on gpu functional ongoing project https://github.com/pytorch/pytorch/issues/149335  rejected">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-rejected"><span class="status-dot dot-rejected"></span>Rejected</span>
+            <span class="bug-api-code">torch.matrix_exp</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">torch.matrix_exp gets stuck on GPU</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/149335" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #149335 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="scatter_add `scatter_add` / `scatter_reduce` on cpu write to the wrong rows when the index is expanded and self has more columns than the index functional ongoing project https://github.com/pytorch/pytorch/issues/203078  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">scatter_add</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`scatter_add` / `scatter_reduce` on CPU write to the wrong rows when the index is expanded and self has more columns than the index</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/203078" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #203078 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search=" growing resize_ of a cpu tensor after share_memory_() segfaults instead of raising crash ongoing project https://github.com/pytorch/pytorch/issues/203729  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Growing resize_ of a CPU tensor after share_memory_() segfaults instead of raising</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/203729" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #203729 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" index_add on an integer tensor truncates a float alpha instead of raising (alpha=2.5 adds 2 * source) functional ongoing project https://github.com/pytorch/pytorch/issues/203852  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">index_add on an integer tensor truncates a float alpha instead of raising (alpha=2.5 adds 2 * source)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/203852" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #203852 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" fill_diagonal_(wrap=true) on a non-contiguous tall matrix writes outside the view or raises after a partial write functional ongoing project https://github.com/pytorch/pytorch/issues/204181  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">fill_diagonal_(wrap=True) on a non-contiguous tall matrix writes outside the view or raises after a partial write</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/204181" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #204181 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Confirmed" data-search="tensor.new_ones `tensor.new_ones` / `new_full` on a sparse csr (csc) tensor return no values and garbage `crow_indices` functional ongoing project https://github.com/pytorch/pytorch/issues/204292  confirmed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
+            <span class="bug-api-code">Tensor.new_ones</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Tensor.new_ones` / `new_full` on a sparse CSR (CSC) tensor return no values and garbage `crow_indices`</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/204292" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #204292 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="tensor.apply_ tensor.apply_ / tensor.map_ do not bump the version counter: backward silently uses the overwritten saved tensor functional ongoing project https://github.com/pytorch/pytorch/issues/205134  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">Tensor.apply_</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Tensor.apply_ / Tensor.map_ do not bump the version counter: backward silently uses the overwritten saved tensor</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/205134" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #205134 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="torch.set_rng_state torch.set_rng_state segfaults on a bytetensor view with a storage offset (regression in 2.9.0) crash ongoing project https://github.com/pytorch/pytorch/issues/207738  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">torch.set_rng_state</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">torch.set_rng_state segfaults on a ByteTensor view with a storage offset (regression in 2.9.0)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/207738" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #207738 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="torch.set_rng_state torch.set_rng_state accepts an inconsistent mt19937 state (left = next = 624); later draws read out of bounds functional ongoing project https://github.com/pytorch/pytorch/issues/207739  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">torch.set_rng_state</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">torch.set_rng_state accepts an inconsistent mt19937 state (left = next = 624); later draws read out of bounds</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pytorch/pytorch/issues/207739" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #207739 ↗</a>
+        </div>
+      </div>
     </div>
   </div>
 </details>
@@ -1607,8 +2099,8 @@ back_label: Back to homepage
     </div>
     <div class="app-summary-right">
       <div class="app-pills-row">
-        <span class="mini-status-pill mini-confirmed">38 Confirmed (Awaiting Fix)</span>
-        <span class="mini-status-pill mini-fixed">12 Fixed</span>
+        <span class="mini-status-pill mini-confirmed">42 Confirmed (Awaiting Fix)</span>
+        <span class="mini-status-pill mini-fixed">8 Fixed</span>
         <span class="mini-status-pill mini-pending">3 Pending</span>
         <span class="mini-status-pill mini-rejected">8 Rejected</span>
       </div>
@@ -1872,10 +2364,10 @@ back_label: Back to homepage
           <a href="https://github.com/tensorflow/tensorflow/issues/94118" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #94118 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Fixed" data-search="tf.raw_ops.avgpool3dgrad floating point exception in `avgpool3dgrad` crash flashfuzz https://github.com/tensorflow/tensorflow/issues/94119  fixed">
+      <div class="bug-card-row" data-status="Confirmed" data-search="tf.raw_ops.avgpool3dgrad floating point exception in `avgpool3dgrad` crash flashfuzz https://github.com/tensorflow/tensorflow/issues/94119  confirmed">
         <div class="bug-row-main">
           <div class="bug-row-tags">
-            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
             <span class="bug-api-code">tf.raw_ops.AvgPool3DGrad</span>
             <span class="bug-type-pill">Crash</span>
             <span class="bug-tool-pill">Flashfuzz</span>
@@ -1942,10 +2434,10 @@ back_label: Back to homepage
           <a href="https://github.com/tensorflow/tensorflow/issues/94130" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #94130 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Fixed" data-search="tf.raw_ops.resourcesparseapplymomentum segmentation fault in `tf.raw_ops.resourcesparseapplymomentum` crash flashfuzz https://github.com/tensorflow/tensorflow/issues/94131  fixed">
+      <div class="bug-card-row" data-status="Confirmed" data-search="tf.raw_ops.resourcesparseapplymomentum segmentation fault in `tf.raw_ops.resourcesparseapplymomentum` crash flashfuzz https://github.com/tensorflow/tensorflow/issues/94131  confirmed">
         <div class="bug-row-main">
           <div class="bug-row-tags">
-            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
             <span class="bug-api-code">tf.raw_ops.ResourceSparseApplyMomentum</span>
             <span class="bug-type-pill">Crash</span>
             <span class="bug-tool-pill">Flashfuzz</span>
@@ -1998,10 +2490,10 @@ back_label: Back to homepage
           <a href="https://github.com/tensorflow/tensorflow/issues/94151" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #94151 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Fixed" data-search="tf.raw_ops.sparsetodense inconsistent error handling in `tf.raw_ops.sparsetodense` between cpu and gpu implementations inconsistent flashfuzz https://github.com/tensorflow/tensorflow/issues/94378  fixed">
+      <div class="bug-card-row" data-status="Confirmed" data-search="tf.raw_ops.sparsetodense inconsistent error handling in `tf.raw_ops.sparsetodense` between cpu and gpu implementations inconsistent flashfuzz https://github.com/tensorflow/tensorflow/issues/94378  confirmed">
         <div class="bug-row-main">
           <div class="bug-row-tags">
-            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
             <span class="bug-api-code">tf.raw_ops.SparseToDense</span>
             <span class="bug-type-pill">Inconsistent</span>
             <span class="bug-tool-pill">Flashfuzz</span>
@@ -2253,10 +2745,10 @@ back_label: Back to homepage
           <a href="https://github.com/tensorflow/tensorflow/issues/97096" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #97096 ↗</a>
         </div>
       </div>
-      <div class="bug-card-row" data-status="Fixed" data-search="tf.raw_ops.sparsesegmentsqrtngradv2 inconsistent error handling in `tf.raw_ops.sparsesegmentsqrtngradv2` between cpu and gpu implementations inconsistent flashfuzz https://github.com/tensorflow/tensorflow/issues/94376  fixed">
+      <div class="bug-card-row" data-status="Confirmed" data-search="tf.raw_ops.sparsesegmentsqrtngradv2 inconsistent error handling in `tf.raw_ops.sparsesegmentsqrtngradv2` between cpu and gpu implementations inconsistent flashfuzz https://github.com/tensorflow/tensorflow/issues/94376  confirmed">
         <div class="bug-row-main">
           <div class="bug-row-tags">
-            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-status-badge badge-confirmed"><span class="status-dot dot-confirmed"></span>Confirmed</span>
             <span class="bug-api-code">tf.raw_ops.SparseSegmentSqrtNGradV2</span>
             <span class="bug-type-pill">Inconsistent</span>
             <span class="bug-tool-pill">Flashfuzz</span>
@@ -2487,14 +2979,14 @@ back_label: Back to homepage
       <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="JAX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E8F0FE"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#1A73E8" text-anchor="middle" letter-spacing="-0.02em">JAX</text></svg>
       <span class="app-name-text">JAX</span>
       <span class="app-domain-pill">Autodiff / ML</span>
-      <span class="app-count-badge">38 bugs</span>
+      <span class="app-count-badge">46 bugs</span>
     </div>
     <div class="app-summary-right">
       <div class="app-pills-row">
         <span class="mini-status-pill mini-confirmed">17 Confirmed (Awaiting Fix)</span>
-        <span class="mini-status-pill mini-fixed">17 Fixed</span>
-        <span class="mini-status-pill mini-pending">2 Pending</span>
-        <span class="mini-status-pill mini-rejected">2 Rejected</span>
+        <span class="mini-status-pill mini-fixed">23 Fixed</span>
+        <span class="mini-status-pill mini-pending">3 Pending</span>
+        <span class="mini-status-pill mini-rejected">3 Rejected</span>
       </div>
       <span class="app-chevron-icon" aria-hidden="true">▼</span>
     </div>
@@ -3031,6 +3523,118 @@ back_label: Back to homepage
         </div>
         <div class="bug-row-actions">
           <a href="https://github.com/jax-ml/jax/issues/41246" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #41246 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="jnp.nonzero jnp.nonzero with size pads with 0 instead of fill_value when the input is empty functional ongoing project https://github.com/jax-ml/jax/issues/42233  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">jnp.nonzero</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">jnp.nonzero with size pads with 0 instead of fill_value when the input is empty</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42233" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42233 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Rejected" data-search="jnp.take `jnp.take` returns the fill value for negative int8 indices on an axis longer than 128 functional ongoing project https://github.com/jax-ml/jax/issues/42377  rejected">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-rejected"><span class="status-dot dot-rejected"></span>Rejected</span>
+            <span class="bug-api-code">jnp.take</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-flag-pill">Duplicate</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`jnp.take` returns the fill value for negative int8 indices on an axis longer than 128</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42377" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42377 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="jnp.nan_to_num `jnp.nan_to_num` replaces a substituted value again when `nan` or `posinf` is infinite functional ongoing project https://github.com/jax-ml/jax/issues/42406  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">jnp.nan_to_num</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`jnp.nan_to_num` replaces a substituted value again when `nan` or `posinf` is infinite</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42406" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42406 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="jnp.choose jnp.choose gives wrong results for in-bounds uint8/int8 indices when len(choices) does not fit the index dtype functional ongoing project https://github.com/jax-ml/jax/issues/42464  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">jnp.choose</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">jnp.choose gives wrong results for in-bounds uint8/int8 indices when len(choices) does not fit the index dtype</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42464" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42464 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="jnp.interp jnp.interp is flat on intervals narrower than spacing(eps), including at the last knot functional ongoing project https://github.com/jax-ml/jax/issues/42650  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">jnp.interp</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">jnp.interp is flat on intervals narrower than spacing(eps), including at the last knot</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42650" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42650 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" uint32 index arrays with values &gt;= 2**31 become negative: x[idx] and .at[...](mode=&#x27;clip&#x27;) return element 0, take_along_axis returns x[-1] functional ongoing project https://github.com/jax-ml/jax/issues/42657  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">uint32 index arrays with values &gt;= 2**31 become negative: x[idx] and .at[...](mode=&#x27;clip&#x27;) return element 0, take_along_axis returns x[-1]</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/42657" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #42657 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="jnp.put `jnp.put` without mode wraps negative indices; the documented default is `clip`, which does not functional ongoing project https://github.com/jax-ml/jax/issues/43094  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">jnp.put</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`jnp.put` without mode wraps negative indices; the documented default is `clip`, which does not</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/43094" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #43094 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="array.view `array.view` from float32 to complex64 loses information (-0.0 becomes 0.0, real part next to inf becomes nan) functional ongoing project https://github.com/jax-ml/jax/issues/43133  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">Array.view</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Array.view` from float32 to complex64 loses information (-0.0 becomes 0.0, real part next to inf becomes nan)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/jax-ml/jax/issues/43133" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #43133 ↗</a>
         </div>
       </div>
     </div>
@@ -4742,6 +5346,164 @@ back_label: Back to homepage
     </div>
   </div>
 </details>
+<details class="app-collapsible-card" id="app-pillow" data-app="pillow">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Pillow"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">PIL</text></svg>
+      <span class="app-name-text">Pillow</span>
+      <span class="app-domain-pill">Imaging Library</span>
+      <span class="app-count-badge">10 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">7 Fixed</span>
+        <span class="mini-status-pill mini-pending">3 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search="image.paste `image.paste()` into an i;16 image writes bytes instead of 16-bit pixels for colour fills and for some masks functional ongoing project https://github.com/python-pillow/pillow/issues/10388  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">Image.paste</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Image.paste()` into an I;16 image writes bytes instead of 16-bit pixels for colour fills and for some masks</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10388" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10388 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="convert `convert(&quot;la&quot;)` with an rgb `info[&quot;transparency&quot;]` stores the red value as l of transparent pixels and misses pixels whose padding byte is not 255 functional ongoing project https://github.com/python-pillow/pillow/issues/10389  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">convert</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`convert(&quot;LA&quot;)` with an RGB `info[&quot;transparency&quot;]` stores the red value as L of transparent pixels and misses pixels whose padding byte is not 255</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10389" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10389 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="image.getcolors `image.getcolors()` with a negative `maxcolors` hangs on images with more than 4 colours functional ongoing project https://github.com/python-pillow/pillow/issues/10433  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">Image.getcolors</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Image.getcolors()` with a negative `maxcolors` hangs on images with more than 4 colours</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10433" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10433 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="getprojection `getprojection()` and `histogram()` of i;16 images read the first `width` bytes of each row instead of the pixels functional ongoing project https://github.com/python-pillow/pillow/issues/10438  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">getprojection</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`getprojection()` and `histogram()` of I;16 images read the first `width` bytes of each row instead of the pixels</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10438" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10438 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="image.putdata `image.putdata()` ignores `scale` and `offset` for multi-band images functional ongoing project https://github.com/python-pillow/pillow/issues/10478  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">Image.putdata</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Image.putdata()` ignores `scale` and `offset` for multi-band images</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10478" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10478 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="image.putdata `image.putdata(bytes)` on an i;16 image copies `width` raw bytes per row instead of one value per pixel functional ongoing project https://github.com/python-pillow/pillow/issues/10522  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">Image.putdata</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Image.putdata(bytes)` on an I;16 image copies `width` raw bytes per row instead of one value per pixel</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10522" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10522 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" an la image from `image.merge()` or `point()` is pasted onto an rgb image as red functional ongoing project https://github.com/python-pillow/pillow/issues/10524  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">An LA image from `Image.merge()` or `point()` is pasted onto an RGB image as red</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10524" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10524 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" a p image with a black and white palette does not survive a bmp round trip: 8-bit data is read as 1-bit functional ongoing project https://github.com/python-pillow/pillow/issues/10711  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">A P image with a black and white palette does not survive a BMP round trip: 8-bit data is read as 1-bit</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10711" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10711 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="imagedraw.floodfill imagedraw.floodfill() with border leaves part of the region unfilled when a pixel already has the fill color functional ongoing project https://github.com/python-pillow/pillow/issues/10712  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">ImageDraw.floodfill</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">ImageDraw.floodfill() with border leaves part of the region unfilled when a pixel already has the fill color</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10712" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10712 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" bmp rle absolute runs are aligned on the file position, so pixel data at an odd offset is decoded wrongly functional ongoing project https://github.com/python-pillow/pillow/issues/10713  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">BMP RLE absolute runs are aligned on the file position, so pixel data at an odd offset is decoded wrongly</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/python-pillow/Pillow/issues/10713" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #10713 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
 <details class="app-collapsible-card" id="app-clang_llvm" data-app="clang_llvm">
   <summary class="app-summary">
     <div class="app-summary-left">
@@ -4885,6 +5647,590 @@ back_label: Back to homepage
         </div>
         <div class="bug-row-actions">
           <a href="https://github.com/llvm/llvm-project/issues/228670" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #228670 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-azurite" data-app="azurite">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Azurite"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">AZU</text></svg>
+      <span class="app-name-text">Azurite</span>
+      <span class="app-domain-pill">Cloud Storage Emulator</span>
+      <span class="app-count-badge">8 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">8 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" container-scoped blob batch runs subrequests on another container whose name starts with the scope container&#x27;s name functional ongoing project https://github.com/azure/azurite/issues/2884  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Container-scoped Blob Batch runs subrequests on another container whose name starts with the scope container&#x27;s name</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2884" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2884 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" copy blob shares the source&#x27;s page ranges and append-block list with the copy: writing to the copy changes the source, and writing to a restored blob changes its snapshot functional ongoing project https://github.com/azure/azurite/issues/2890  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Copy Blob shares the source&#x27;s page ranges and append-block list with the copy: writing to the copy changes the source, and writing to a restored blob changes its snapshot</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2890" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2890 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" copy blob over an existing block blob replaces the destination&#x27;s access tier with the source&#x27;s when `x-ms-access-tier` is not sent functional ongoing project https://github.com/azure/azurite/issues/2901  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Copy Blob over an existing block blob replaces the destination&#x27;s access tier with the source&#x27;s when `x-ms-access-tier` is not sent</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2901" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2901 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="x-ms-tags `x-ms-tags` parsing: a tag value containing `=` is cut at the `=`, and a tag without `=` or with a bad `%` escape answers 500 functional ongoing project https://github.com/azure/azurite/issues/2908  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">x-ms-tags</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`x-ms-tags` parsing: a tag value containing `=` is cut at the `=`, and a tag without `=` or with a bad `%` escape answers 500</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2908" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2908 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" put page with x-ms-page-write: clear and an open-ended range (bytes=0-) or no range clears the whole blob functional ongoing project https://github.com/azure/azurite/issues/2918  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Put Page with x-ms-page-write: clear and an open-ended range (bytes=0-) or no range clears the whole blob</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2918" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2918 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" copy blob of a sealed append blob creates an unsealed copy that accepts append block functional ongoing project https://github.com/azure/azurite/issues/2919  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Copy Blob of a sealed append blob creates an unsealed copy that accepts Append Block</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2919" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2919 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" writes ignore x-ms-if-tags when if-match, if-none-match, if-modified-since or if-unmodified-since is also sent: delete blob deletes a blob whose tag condition is false functional ongoing project https://github.com/azure/azurite/issues/2922  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Writes ignore x-ms-if-tags when If-Match, If-None-Match, If-Modified-Since or If-Unmodified-Since is also sent: Delete Blob deletes a blob whose tag condition is false</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2922" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2922 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" set container acl and create container accept an undefined x-ms-blob-public-access value; the container then answers 500 to every request and cannot be repaired or deleted functional ongoing project https://github.com/azure/azurite/issues/2923  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Set Container ACL and Create Container accept an undefined x-ms-blob-public-access value; the container then answers 500 to every request and cannot be repaired or deleted</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Azure/Azurite/issues/2923" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2923 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-polars" data-app="polars">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Polars"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">POL</text></svg>
+      <span class="app-name-text">Polars</span>
+      <span class="app-domain-pill">DataFrame Library</span>
+      <span class="app-count-badge">8 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">4 Fixed</span>
+        <span class="mini-status-pill mini-pending">4 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" row-oriented dataframe construction stores integers other than 1 as `false` in a boolean column functional ongoing project https://github.com/pola-rs/polars/issues/30541  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Row-oriented DataFrame construction stores integers other than 1 as `false` in a Boolean column</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30541" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30541 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="cumulative_eval `cumulative_eval(..., min_samples=0)` returns one value less than the input length functional ongoing project https://github.com/pola-rs/polars/issues/30625  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">cumulative_eval</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`cumulative_eval(..., min_samples=0)` returns one value less than the input length</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30625" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30625 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="pl.int_ranges `pl.int_ranges(..., dtype=pl.uint8)` silently turns elements outside the dtype&#x27;s range into null functional ongoing project https://github.com/pola-rs/polars/issues/30643  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">pl.int_ranges</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`pl.int_ranges(..., dtype=pl.UInt8)` silently turns elements outside the dtype&#x27;s range into null</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30643" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30643 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="groupby.having `groupby.having(...).having(...)` applies its predicates only the first time the `groupby` is used functional ongoing project https://github.com/pola-rs/polars/issues/30691  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">GroupBy.having</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`GroupBy.having(...).having(...)` applies its predicates only the first time the `GroupBy` is used</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30691" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30691 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="merge_sorted `merge_sorted` on an `enum` key compares category strings, so the output is not sorted functional ongoing project https://github.com/pola-rs/polars/issues/30820  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">merge_sorted</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`merge_sorted` on an `Enum` key compares category strings, so the output is not sorted</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30820" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30820 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="drop_nans `drop_nans()` in `group_by().agg()` drops null values whose underlying slot is nan (regression since 1.35) functional ongoing project https://github.com/pola-rs/polars/issues/30823  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">drop_nans</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`drop_nans()` in `group_by().agg()` drops null values whose underlying slot is NaN (regression since 1.35)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/30823" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #30823 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="str.slice `str.slice` with an offset outside the int64 range returns null for every string functional ongoing project https://github.com/pola-rs/polars/issues/31332  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">str.slice</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`str.slice` with an offset outside the Int64 range returns null for every string</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/31332" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #31332 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="dt.truncate `dt.truncate` on `date` before 1970 returns the day after the bucket start for hour-based widths functional ongoing project https://github.com/pola-rs/polars/issues/31333  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">dt.truncate</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`dt.truncate` on `Date` before 1970 returns the day after the bucket start for hour-based widths</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/pola-rs/polars/issues/31333" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #31333 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-kubernetes" data-app="kubernetes">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kubernetes"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KUB</text></svg>
+      <span class="app-name-text">Kubernetes</span>
+      <span class="app-domain-pill">Container Orchestration</span>
+      <span class="app-count-badge">7 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">7 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" server-side apply that removes a manager&#x27;s last finalizer also removes the `foregrounddeletion` or `orphan` finalizer, and the object is deleted at once functional ongoing project https://github.com/kubernetes/kubernetes/issues/143637  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Server-side apply that removes a manager&#x27;s last finalizer also removes the `foregroundDeletion` or `orphan` finalizer, and the object is deleted at once</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/143637" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #143637 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" strategic merge patch with `&quot;$deletefromprimitivelist/&lt;field&gt;&quot;: null` deletes the whole field instead of no element functional ongoing project https://github.com/kubernetes/kubernetes/issues/143638  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Strategic merge patch with `&quot;$deleteFromPrimitiveList/&lt;field&gt;&quot;: null` deletes the whole field instead of no element</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/143638" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #143638 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" cluster-wide list with `fieldselector=metadata.namespace=&lt;ns&gt;` and `limit` repeats objects or ends early on the continued page functional ongoing project https://github.com/kubernetes/kubernetes/issues/143868  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Cluster-wide list with `fieldSelector=metadata.namespace=&lt;ns&gt;` and `limit` repeats objects or ends early on the continued page</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/143868" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #143868 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" list with `limit` and `resourceversion` (no `resourceversionmatch`) is served at the latest revision, not the exact one, when the field selector names one object functional ongoing project https://github.com/kubernetes/kubernetes/issues/143905  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">List with `limit` and `resourceVersion` (no `resourceVersionMatch`) is served at the latest revision, not the exact one, when the field selector names one object</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/143905" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #143905 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" a `/scale` update that keeps `spec.replicas` unchanged drops the creating manager&#x27;s ownership of `spec.replicas`; a later server-side apply then changes it without a conflict functional ongoing project https://github.com/kubernetes/kubernetes/issues/144203  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">A `/scale` update that keeps `spec.replicas` unchanged drops the creating manager&#x27;s ownership of `spec.replicas`; a later server-side apply then changes it without a conflict</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/144203" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #144203 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" deviceclass with opaque config parameters: a labels-only or empty patch increments metadata.generation functional ongoing project https://github.com/kubernetes/kubernetes/issues/144472  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">DeviceClass with opaque config parameters: a labels-only or empty patch increments metadata.generation</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/144472" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #144472 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" server-side apply rounds integers outside int64 in rawextension fields (deviceclass opaque parameters, controllerrevision data), even when the apply sets only a label functional ongoing project https://github.com/kubernetes/kubernetes/issues/144636  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Server-side apply rounds integers outside int64 in RawExtension fields (DeviceClass opaque parameters, ControllerRevision data), even when the apply sets only a label</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/kubernetes/kubernetes/issues/144636" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #144636 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-networkx" data-app="networkx">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NetworkX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NET</text></svg>
+      <span class="app-name-text">NetworkX</span>
+      <span class="app-domain-pill">Graph Library</span>
+      <span class="app-count-badge">7 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">4 Fixed</span>
+        <span class="mini-status-pill mini-pending">1 Pending</span>
+        <span class="mini-status-pill mini-rejected">2 Rejected</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Rejected" data-search=" is_path returns true for a one-node path whose node is not in g functional ongoing project https://github.com/networkx/networkx/issues/8990  rejected">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-rejected"><span class="status-dot dot-rejected"></span>Rejected</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">is_path returns True for a one-node path whose node is not in G</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/8990" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8990 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" dag_longest_path loops forever when the longest path starts at a nan node functional ongoing project https://github.com/networkx/networkx/issues/8995  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">dag_longest_path loops forever when the longest path starts at a NaN node</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/8995" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8995 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" dfs_edges, dfs_preorder_nodes and dfs_tree with depth_limit=0 search to depth 1 functional ongoing project https://github.com/networkx/networkx/issues/8997  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">dfs_edges, dfs_preorder_nodes and dfs_tree with depth_limit=0 search to depth 1</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/8997" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8997 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" kosaraju_strongly_connected_components with source yields sets that are not sccs functional ongoing project https://github.com/networkx/networkx/issues/9003  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">kosaraju_strongly_connected_components with source yields sets that are not SCCs</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/9003" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #9003 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Rejected" data-search=" complement of an undirected multigraph adds two parallel edges for each missing edge functional ongoing project https://github.com/networkx/networkx/issues/9025  rejected">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-rejected"><span class="status-dot dot-rejected"></span>Rejected</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">complement of an undirected MultiGraph adds two parallel edges for each missing edge</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/9025" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #9025 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" contracted_nodes with copy=true modifies the &quot;contraction&quot; attribute of the input graph functional ongoing project https://github.com/networkx/networkx/issues/9026  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">contracted_nodes with copy=True modifies the &quot;contraction&quot; attribute of the input graph</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/9026" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #9026 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="double_edge_swap `double_edge_swap` never returns when one node holds every edge (`max_tries` is not applied) functional ongoing project https://github.com/networkx/networkx/issues/9071  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">double_edge_swap</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`double_edge_swap` never returns when one node holds every edge (`max_tries` is not applied)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/networkx/networkx/issues/9071" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #9071 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-meilisearch" data-app="meilisearch">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Meilisearch"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">MEI</text></svg>
+      <span class="app-name-text">Meilisearch</span>
+      <span class="app-domain-pill">Search Engine</span>
+      <span class="app-count-badge">6 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">6 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search="attribute != value `attribute != value` returns no documents when no document has ever had the attribute, while `not attribute = value` returns all of them functional ongoing project https://github.com/meilisearch/meilisearch/issues/6710  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">attribute != value</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`attribute != value` returns no documents when no document has ever had the attribute, while `NOT attribute = value` returns all of them</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6710" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6710 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="page `page` near 2^63 makes the search offset wrap around and returns the first pages again functional ongoing project https://github.com/meilisearch/meilisearch/issues/6722  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">page</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`page` near 2^63 makes the search offset wrap around and returns the first pages again</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6722" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6722 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" a failed `indexupdate` task that renames and changes the primary key keeps the rename, so the old index name disappears functional ongoing project https://github.com/meilisearch/meilisearch/issues/6730  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">A failed `indexUpdate` task that renames and changes the primary key keeps the rename, so the old index name disappears</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6730" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6730 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" with a space in `nonseparatortokens`, a document is not found by its own text functional ongoing project https://github.com/meilisearch/meilisearch/issues/6776  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">With a space in `nonSeparatorTokens`, a document is not found by its own text</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6776" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6776 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="retrievevectors `retrievevectors` with explicit `displayedattributes` is inverted: `_vectors` is shown when not listed and hidden when listed functional ongoing project https://github.com/meilisearch/meilisearch/issues/6777  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">retrieveVectors</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`retrieveVectors` with explicit `displayedAttributes` is inverted: `_vectors` is shown when not listed and hidden when listed</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6777" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6777 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="attributestoretrieve `attributestoretrieve` of a nested field returns an empty hit when `displayedattributes` lists its parent functional ongoing project https://github.com/meilisearch/meilisearch/issues/6778  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">attributesToRetrieve</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`attributesToRetrieve` of a nested field returns an empty hit when `displayedAttributes` lists its parent</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/meilisearch/meilisearch/issues/6778" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6778 ↗</a>
         </div>
       </div>
     </div>
@@ -5073,6 +6419,800 @@ back_label: Back to homepage
     </div>
   </div>
 </details>
+<details class="app-collapsible-card" id="app-keydb" data-app="keydb">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="KeyDB"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KEY</text></svg>
+      <span class="app-name-text">KeyDB</span>
+      <span class="app-domain-pill">Key-Value Store</span>
+      <span class="app-count-badge">5 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">5 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" [bug] `decrby k -9223372036854775808` stores a wrapped value instead of failing (fixed in redis 7.0, still in keydb 6.3.4) functional ongoing project https://github.com/snapchat/keydb/issues/982  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">[BUG] `DECRBY k -9223372036854775808` stores a wrapped value instead of failing (fixed in Redis 7.0, still in KeyDB 6.3.4)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Snapchat/KeyDB/issues/982" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #982 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" [bug] set ... keepttl on a logically expired key replies ok and then loses the value functional ongoing project https://github.com/snapchat/keydb/issues/983  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">[BUG] SET ... KEEPTTL on a logically expired key replies OK and then loses the value</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Snapchat/KeyDB/issues/983" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #983 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" [bug] keydb.nhset and keydb.hrename modify a key without signalling it: watch never aborts, and the dataset is not marked dirty crash ongoing project https://github.com/snapchat/keydb/issues/984  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">[BUG] KEYDB.NHSET and KEYDB.HRENAME modify a key without signalling it: WATCH never aborts, and the dataset is not marked dirty</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Snapchat/KeyDB/issues/984" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #984 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" [bug] geosearch bybox misses members that are inside the box functional ongoing project https://github.com/snapchat/keydb/issues/985  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">[BUG] GEOSEARCH BYBOX misses members that are inside the box</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Snapchat/KeyDB/issues/985" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #985 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" [crash] `llen` or `lpop` on a key written by `keydb.nhset` with more than one value crashes the server crash ongoing project https://github.com/snapchat/keydb/issues/986  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">[CRASH] `LLEN` or `LPOP` on a key written by `KEYDB.NHSET` with more than one value crashes the server</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/Snapchat/KeyDB/issues/986" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #986 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-kvrocks" data-app="kvrocks">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kvrocks"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">KVR</text></svg>
+      <span class="app-name-text">Kvrocks</span>
+      <span class="app-domain-pill">Key-Value Store</span>
+      <span class="app-count-badge">5 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">4 Fixed</span>
+        <span class="mini-status-pill mini-pending">1 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" xdel counts a repeated id once per occurrence, desyncing and then underflowing the stream length functional ongoing project https://github.com/apache/kvrocks/issues/3700  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">XDEL counts a repeated ID once per occurrence, desyncing and then underflowing the stream length</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/apache/kvrocks/issues/3700" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3700 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" xdel of several ids recomputes first/last entry from a stale snapshot, leaving stream metadata on a deleted entry (xinfo stream &quot;no such key&quot;, xtrim minid deletes a survivor) functional ongoing project https://github.com/apache/kvrocks/issues/3702  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">XDEL of several IDs recomputes first/last entry from a stale snapshot, leaving stream metadata on a deleted entry (XINFO STREAM &quot;no such key&quot;, XTRIM MINID deletes a survivor)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/apache/kvrocks/issues/3702" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3702 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" sort ... store does not mark its destination key as modified, so a watch on that key never aborts exec crash ongoing project https://github.com/apache/kvrocks/issues/3703  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">SORT ... STORE does not mark its destination key as modified, so a WATCH on that key never aborts EXEC</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/apache/kvrocks/issues/3703" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3703 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="zdiffstore `zdiffstore` and `zinterstore` with numkeys 0 crash the server (sigsegv) crash ongoing project https://github.com/apache/kvrocks/issues/3729  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">ZDIFFSTORE</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`ZDIFFSTORE` and `ZINTERSTORE` with numkeys 0 crash the server (SIGSEGV)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/apache/kvrocks/issues/3729" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3729 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="xadd `xadd` accepts an id with ms 2^64-1, after which `xadd *` wraps to `0-0` and entries become invisible functional ongoing project https://github.com/apache/kvrocks/issues/3730  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">XADD</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`XADD` accepts an ID with ms 2^64-1, after which `XADD *` wraps to `0-0` and entries become invisible</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/apache/kvrocks/issues/3730" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3730 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-pikiwidb" data-app="pikiwidb">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PikiwiDB"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">PIK</text></svg>
+      <span class="app-name-text">PikiwiDB</span>
+      <span class="app-domain-pill">Key-Value Store</span>
+      <span class="app-count-badge">5 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">5 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" smove to a wrong-type destination fails with wrongtype but has already removed the member from the source functional ongoing project https://github.com/openatomfoundation/pikiwidb/issues/3304  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">SMOVE to a wrong-type destination fails with WRONGTYPE but has already removed the member from the source</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/OpenAtomFoundation/pikiwidb/issues/3304" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3304 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" pfadd with no elements on an existing hyperloglog replies 1 and overwrites the registers with an empty string functional ongoing project https://github.com/openatomfoundation/pikiwidb/issues/3305  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">PFADD with no elements on an existing HyperLogLog replies 1 and overwrites the registers with an empty string</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/OpenAtomFoundation/pikiwidb/issues/3305" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3305 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" every stream key looks nonexistent to the string commands, so append/setrange silently replace a live stream functional ongoing project https://github.com/openatomfoundation/pikiwidb/issues/3306  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Every stream key looks nonexistent to the string commands, so APPEND/SETRANGE silently replace a live stream</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/OpenAtomFoundation/pikiwidb/issues/3306" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3306 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="xinfo `xinfo` reads arguments out of bounds: one argument can crash the server, `xinfo groups`/`consumers` never reply crash ongoing project https://github.com/openatomfoundation/pikiwidb/issues/3308  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">XINFO</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`XINFO` reads arguments out of bounds: one argument can crash the server, `XINFO GROUPS`/`CONSUMERS` never reply</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/OpenAtomFoundation/pikiwidb/issues/3308" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3308 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="georadius `georadius`/`georadiusbymember` with a `count` above `int_max` abort the server (uncaught `std::out_of_range`) crash ongoing project https://github.com/openatomfoundation/pikiwidb/issues/3309  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">GEORADIUS</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`GEORADIUS`/`GEORADIUSBYMEMBER` with a `COUNT` above `INT_MAX` abort the server (uncaught `std::out_of_range`)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/OpenAtomFoundation/pikiwidb/issues/3309" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3309 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-garnet" data-app="garnet">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Garnet"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">GAR</text></svg>
+      <span class="app-name-text">Garnet</span>
+      <span class="app-domain-pill">Key-Value Store</span>
+      <span class="app-count-badge">5 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">4 Fixed</span>
+        <span class="mini-status-pill mini-pending">1 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" an integer argument &gt;= 2^64 returns &quot;err protocol error&quot; and closes the connection (incrby, pexpire, lrange, lindex, …) functional ongoing project https://github.com/microsoft/garnet/issues/2249  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">An integer argument &gt;= 2^64 returns &quot;ERR Protocol Error&quot; and closes the connection (INCRBY, PEXPIRE, LRANGE, LINDEX, …)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/microsoft/garnet/issues/2249" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2249 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" multi-key pfcount returns 0 when the last key given does not exist functional ongoing project https://github.com/microsoft/garnet/issues/2264  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Multi-key PFCOUNT returns 0 when the last key given does not exist</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/microsoft/garnet/issues/2264" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2264 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" geoadd updating a member&#x27;s position keeps the member&#x27;s old ttl, so the new position is silently deleted functional ongoing project https://github.com/microsoft/garnet/issues/2265  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">GEOADD updating a member&#x27;s position keeps the member&#x27;s old TTL, so the new position is silently deleted</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/microsoft/garnet/issues/2265" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2265 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" blpop with a 0 timeout queued in multi never replies at exec, and leaves the key unusable for every client functional ongoing project https://github.com/microsoft/garnet/issues/2266  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">BLPOP with a 0 timeout queued in MULTI never replies at EXEC, and leaves the key unusable for every client</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/microsoft/garnet/issues/2266" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2266 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="subscribe `subscribe` queued in `multi` makes `exec` fail halfway and leaves the transaction&#x27;s key locked for every client functional ongoing project https://github.com/microsoft/garnet/issues/2312  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">SUBSCRIBE</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`SUBSCRIBE` queued in `MULTI` makes `EXEC` fail halfway and leaves the transaction&#x27;s key locked for every client</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/microsoft/garnet/issues/2312" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2312 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-nats" data-app="nats">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NATS Server"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NAT</text></svg>
+      <span class="app-name-text">NATS Server</span>
+      <span class="app-domain-pill">Message Broker</span>
+      <span class="app-count-badge">5 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">3 Fixed</span>
+        <span class="mini-status-pill mini-pending">2 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" ackpolicy all: after the ack of a redelivered message, acks of messages delivered before it are ignored and those messages are redelivered functional ongoing project https://github.com/nats-io/nats-server/issues/8836  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">AckPolicy all: after the ack of a redelivered message, acks of messages delivered before it are ignored and those messages are redelivered</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/nats-io/nats-server/issues/8836" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8836 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" deliverpolicy last_per_subject: after a server restart or a stream restore the consumer delivers superseded messages, and after consumer.reset it skips an unacked message functional ongoing project https://github.com/nats-io/nats-server/issues/8858  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">DeliverPolicy last_per_subject: after a server restart or a stream restore the consumer delivers superseded messages, and after CONSUMER.RESET it skips an unacked message</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/nats-io/nats-server/issues/8858" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8858 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" restore of a v2 stream snapshot loses the nats-msg-id dedupe state: a duplicate is stored and nats-expected-last-msg-id is refused functional ongoing project https://github.com/nats-io/nats-server/issues/8868  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Restore of a V2 stream snapshot loses the Nats-Msg-Id dedupe state: a duplicate is stored and Nats-Expected-Last-Msg-Id is refused</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/nats-io/nats-server/issues/8868" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8868 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" settings `max_msgs_per_subject` on a sealed stream deletes messages functional ongoing project https://github.com/nats-io/nats-server/issues/8981  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">Settings `max_msgs_per_subject` on a sealed stream deletes messages</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/nats-io/nats-server/issues/8981" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8981 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" an ack on a sealed work-queue stream removes the message functional ongoing project https://github.com/nats-io/nats-server/issues/8982  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">An ack on a sealed work-queue stream removes the message</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/nats-io/nats-server/issues/8982" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8982 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-dragonfly" data-app="dragonfly">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Dragonfly"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">DRA</text></svg>
+      <span class="app-name-text">Dragonfly</span>
+      <span class="app-domain-pill">Key-Value Store</span>
+      <span class="app-count-badge">3 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">3 Fixed</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" xtrim/xadd minid accept the range specials &#x27;+&#x27; and &#x27;-&#x27;; minid + deletes the whole stream functional ongoing project https://github.com/dragonflydb/dragonfly/issues/8617  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">XTRIM/XADD MINID accept the range specials &#x27;+&#x27; and &#x27;-&#x27;; MINID + deletes the whole stream</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/dragonflydb/dragonfly/issues/8617" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8617 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" get of a value &gt;= 16 kb returns a zero-copy borrow that a later setbit mutates before the reply is sent functional ongoing project https://github.com/dragonflydb/dragonfly/issues/8628  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">GET of a value &gt;= 16 KB returns a zero-copy borrow that a later SETBIT mutates before the reply is sent</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/dragonflydb/dragonfly/issues/8628" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8628 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search=" &#x27;*&#x27; is accepted as a stream id outside xadd and the id is then read uninitialized; xtrim minid * deletes the whole stream functional ongoing project https://github.com/dragonflydb/dragonfly/issues/8629  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">&#x27;*&#x27; is accepted as a stream ID outside XADD and the ID is then read uninitialized; XTRIM MINID * deletes the whole stream</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/dragonflydb/dragonfly/issues/8629" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #8629 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-cedar" data-app="cedar">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cedar"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">CED</text></svg>
+      <span class="app-name-text">Cedar</span>
+      <span class="app-domain-pill">Authorization Policy</span>
+      <span class="app-count-badge">3 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">1 Fixed</span>
+        <span class="mini-status-pill mini-pending">2 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" a long acyclic entity parent chain overflows the stack and aborts the process while entities are loaded crash ongoing project https://github.com/cedar-policy/cedar/issues/2660  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">A long acyclic entity parent chain overflows the stack and aborts the process while entities are loaded</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/cedar-policy/cedar/issues/2660" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2660 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Fixed" data-search="cedar evaluate --schema `cedar evaluate --schema` without `--entities` does not add the schema&#x27;s action entities, so `action in action::&quot;group&quot;` is false functional ongoing project https://github.com/cedar-policy/cedar/issues/2680  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-api-code">cedar evaluate --schema</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`cedar evaluate --schema` without `--entities` does not add the schema&#x27;s action entities, so `action in Action::&quot;group&quot;` is false</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/cedar-policy/cedar/issues/2680" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2680 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="@id `@id(&quot;policy1&quot;)` on the first policy makes the policy set fail with &quot;duplicate template or policy id&quot; functional ongoing project https://github.com/cedar-policy/cedar/issues/2732  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">@id</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`@id(&quot;policy1&quot;)` on the first policy makes the policy set fail with &quot;duplicate template or policy id&quot;</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/cedar-policy/cedar/issues/2732" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2732 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-nebula" data-app="nebula">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NebulaGraph"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">NEB</text></svg>
+      <span class="app-name-text">NebulaGraph</span>
+      <span class="app-domain-pill">Graph Database</span>
+      <span class="app-count-badge">2 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">2 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" graphd crashes (sigsegv) when a duration value is hashed: union, distinct, group by, count(distinct) crash ongoing project https://github.com/vesoft-inc/nebula/issues/6198  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">graphd crashes (SIGSEGV) when a duration value is hashed: UNION, DISTINCT, GROUP BY, count(DISTINCT)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/vesoft-inc/nebula/issues/6198" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6198 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" graphd crashes (sigsegv) on lookup with the property on the right side of starts with or in crash ongoing project https://github.com/vesoft-inc/nebula/issues/6199  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Crash</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">graphd crashes (SIGSEGV) on LOOKUP with the property on the right side of STARTS WITH or IN</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/vesoft-inc/nebula/issues/6199" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #6199 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-consul" data-app="consul">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Consul"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">CON</text></svg>
+      <span class="app-name-text">Consul</span>
+      <span class="app-domain-pill">Service Discovery</span>
+      <span class="app-count-badge">2 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">2 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" agent: a refused check re-registration (500) removes the existing check, so a failing instance becomes passing and its sessions and locks are lost functional ongoing project https://github.com/hashicorp/consul/issues/24231  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">agent: a refused check re-registration (500) removes the existing check, so a failing instance becomes passing and its sessions and locks are lost</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/hashicorp/consul/issues/24231" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #24231 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search=" state: destroying one session sets the session check of its name critical and destroys other live sessions with the same name functional ongoing project https://github.com/hashicorp/consul/issues/24232  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">state: destroying one session sets the session check of its name critical and destroys other live sessions with the same name</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/hashicorp/consul/issues/24232" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #24232 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-sympy" data-app="sympy">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SymPy"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">SYM</text></svg>
+      <span class="app-name-text">SymPy</span>
+      <span class="app-domain-pill">Computer Algebra</span>
+      <span class="app-count-badge">2 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">2 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search="poly.all_roots `poly.all_roots()` and `rootof` never return for `(8*x**2 + 12*x + 9)*(x - 1)` functional ongoing project https://github.com/sympy/sympy/issues/31498  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">Poly.all_roots</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`Poly.all_roots()` and `rootof` never return for `(8*x**2 + 12*x + 9)*(x - 1)`</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/sympy/sympy/issues/31498" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #31498 ↗</a>
+        </div>
+      </div>
+      <div class="bug-card-row" data-status="Pending" data-search="rootsum `rootsum` gives wrong results when a symbol is named `r0` (wrong derivative of an integral) functional ongoing project https://github.com/sympy/sympy/issues/31499  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">RootSum</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`RootSum` gives wrong results when a symbol is named `r0` (wrong derivative of an integral)</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/sympy/sympy/issues/31499" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #31499 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-emqx" data-app="emqx">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="EMQX"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">EMQ</text></svg>
+      <span class="app-name-text">EMQX</span>
+      <span class="app-domain-pill">MQTT Broker</span>
+      <span class="app-count-badge">1 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-fixed">1 Fixed</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Fixed" data-search=" a qos 1 message dropped for exceeding the client&#x27;s maximum packet size blocks every later qos 1 message to that client functional ongoing project https://github.com/emqx/emqx/issues/19808  fixed">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-fixed"><span class="status-dot dot-fixed"></span>Fixed</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">A QoS 1 message dropped for exceeding the client&#x27;s Maximum Packet Size blocks every later QoS 1 message to that client</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/emqx/emqx/issues/19808" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #19808 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-openfga" data-app="openfga">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="OpenFGA"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">OPE</text></svg>
+      <span class="app-name-text">OpenFGA</span>
+      <span class="app-domain-pill">Authorization Service</span>
+      <span class="app-count-badge">1 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">1 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search=" in-memory datastore: readauthorizationmodels pagination returns the same model twice when a model is written between page reads functional ongoing project https://github.com/openfga/openfga/issues/3383  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">In-memory datastore: ReadAuthorizationModels pagination returns the same model twice when a model is written between page reads</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/openfga/openfga/issues/3383" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #3383 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+<details class="app-collapsible-card" id="app-shapely" data-app="shapely">
+  <summary class="app-summary">
+    <div class="app-summary-left">
+      <svg class="app-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Shapely"><rect x="2" y="4" width="20" height="16" rx="4" fill="#E2E8F0"/><text x="12" y="15.5" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="-0.02em">SHA</text></svg>
+      <span class="app-name-text">Shapely</span>
+      <span class="app-domain-pill">Geometry Library</span>
+      <span class="app-count-badge">1 bugs</span>
+    </div>
+    <div class="app-summary-right">
+      <div class="app-pills-row">
+        <span class="mini-status-pill mini-pending">1 Pending</span>
+      </div>
+      <span class="app-chevron-icon" aria-hidden="true">▼</span>
+    </div>
+  </summary>
+  <div class="app-details-body">
+    <div class="bugs-cards-list">
+      <div class="bug-card-row" data-status="Pending" data-search="coverage_invalid_edges `coverage_invalid_edges` and `coverage_clean` skip a missing geometry and shift every later result by one functional ongoing project https://github.com/shapely/shapely/issues/2573  pending">
+        <div class="bug-row-main">
+          <div class="bug-row-tags">
+            <span class="bug-status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending</span>
+            <span class="bug-api-code">coverage_invalid_edges</span>
+            <span class="bug-type-pill">Functional</span>
+            <span class="bug-tool-pill">Ongoing Project</span>
+          </div>
+          <div class="bug-title-text">`coverage_invalid_edges` and `coverage_clean` skip a missing geometry and shift every later result by one</div>
+        </div>
+        <div class="bug-row-actions">
+          <a href="https://github.com/shapely/shapely/issues/2573" target="_blank" rel="noopener noreferrer" class="bug-link-btn" title="View bug tracker entry">Issue #2573 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -5100,7 +7240,7 @@ back_label: Back to homepage
       data: {
         labels: ['Confirmed (Awaiting Fix)', 'Fixed', 'Pending', 'Rejected'],
         datasets: [{
-          data: [154, 82, 54, 33],
+          data: [166, 118, 115, 37],
           backgroundColor: donutColors(),
           borderWidth: 2,
           borderColor: cssVar('--surface', '#ffffff'),
@@ -5117,7 +7257,7 @@ back_label: Back to homepage
             callbacks: {
               label: function(context) {
                 const val = context.parsed;
-                const total = 323;
+                const total = 436;
                 const pct = ((val / total) * 100).toFixed(1);
                 return ' ' + val + ' (' + pct + '%)';
               }

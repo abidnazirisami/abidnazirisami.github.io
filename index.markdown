@@ -44,7 +44,7 @@ I am a fifth-year PhD candidate at [NC State](https://www.ncsu.edu/), where I wo
 
 <p class="lede">I love finding bugs in complex software.</p>
 
-My passion is developing testing techniques that reveal these bugs. Complex software is hard to test: its inputs must satisfy many constraints, and there is often no simple way to tell whether an output is correct. Deep learning libraries, compilers, databases, and LLM serving engines are examples of complex software where I have found bugs using the techniques I developed and studied. I report each bug to the developers so that it gets fixed, and this is how I help build more robust software.
+My passion is developing testing techniques that reveal these bugs. Complex software is hard to test: its inputs must satisfy many constraints, and there is often no simple way to tell whether an output is correct. Deep learning libraries, LLM serving engines, compilers, databases, cloud infrastructure, and scientific libraries are examples of complex software where I have found bugs using the techniques I developed and studied. I report each bug to the developers so that it gets fixed, and this is how I help build more robust software.
 
 <h2 id="reported-bugs">Reported Bugs</h2>
 

@@ -1,0 +1,13 @@
+Reported:,10,7,7,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+Image.paste,https://github.com/python-pillow/Pillow/issues/10388,Fixed,,,Functional,,,`Image.paste()` into an I;16 image writes bytes instead of 16-bit pixels for colour fills and for some masks,Ongoing Project
+convert,https://github.com/python-pillow/Pillow/issues/10389,Fixed,,,Functional,,,"`convert(""LA"")` with an RGB `info[""transparency""]` stores the red value as L of transparent pixels and misses pixels whose padding byte is not 255",Ongoing Project
+Image.getcolors,https://github.com/python-pillow/Pillow/issues/10433,Fixed,,,Functional,,,`Image.getcolors()` with a negative `maxcolors` hangs on images with more than 4 colours,Ongoing Project
+getprojection,https://github.com/python-pillow/Pillow/issues/10438,Fixed,,,Functional,,,`getprojection()` and `histogram()` of I;16 images read the first `width` bytes of each row instead of the pixels,Ongoing Project
+Image.putdata,https://github.com/python-pillow/Pillow/issues/10478,Fixed,,,Functional,,,`Image.putdata()` ignores `scale` and `offset` for multi-band images,Ongoing Project
+Image.putdata,https://github.com/python-pillow/Pillow/issues/10522,Fixed,,,Functional,,,`Image.putdata(bytes)` on an I;16 image copies `width` raw bytes per row instead of one value per pixel,Ongoing Project
+,https://github.com/python-pillow/Pillow/issues/10524,Fixed,,,Functional,,,An LA image from `Image.merge()` or `point()` is pasted onto an RGB image as red,Ongoing Project
+,https://github.com/python-pillow/Pillow/issues/10711,Pending,,,Functional,,,A P image with a black and white palette does not survive a BMP round trip: 8-bit data is read as 1-bit,Ongoing Project
+ImageDraw.floodfill,https://github.com/python-pillow/Pillow/issues/10712,Pending,,,Functional,,,ImageDraw.floodfill() with border leaves part of the region unfilled when a pixel already has the fill color,Ongoing Project
+,https://github.com/python-pillow/Pillow/issues/10713,Pending,,,Functional,,,"BMP RLE absolute runs are aligned on the file position, so pixel data at an odd offset is decoded wrongly",Ongoing Project

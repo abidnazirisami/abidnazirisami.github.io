@@ -1,0 +1,10 @@
+Reported:,7,4,4,,,2,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/networkx/networkx/issues/8990,Rejected,,,Functional,,,Closed as not planned,Ongoing Project
+,https://github.com/networkx/networkx/issues/8995,Fixed,,,Functional,,,dag_longest_path loops forever when the longest path starts at a NaN node,Ongoing Project
+,https://github.com/networkx/networkx/issues/8997,Fixed,,,Functional,,,"dfs_edges, dfs_preorder_nodes and dfs_tree with depth_limit=0 search to depth 1",Ongoing Project
+,https://github.com/networkx/networkx/issues/9003,Fixed,,,Functional,,,kosaraju_strongly_connected_components with source yields sets that are not SCCs,Ongoing Project
+,https://github.com/networkx/networkx/issues/9025,Rejected,,,Functional,,,Closed as not planned,Ongoing Project
+,https://github.com/networkx/networkx/issues/9026,Fixed,,,Functional,,,"contracted_nodes with copy=True modifies the ""contraction"" attribute of the input graph",Ongoing Project
+double_edge_swap,https://github.com/networkx/networkx/issues/9071,Pending,,,Functional,,,`double_edge_swap` never returns when one node holds every edge (`max_tries` is not applied),Ongoing Project

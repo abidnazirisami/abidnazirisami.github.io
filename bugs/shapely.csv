@@ -1,0 +1,4 @@
+Reported:,1,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+coverage_invalid_edges,https://github.com/shapely/shapely/issues/2573,Pending,,,Functional,,,`coverage_invalid_edges` and `coverage_clean` skip a missing geometry and shift every later result by one,Ongoing Project

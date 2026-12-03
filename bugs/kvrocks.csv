@@ -1,0 +1,8 @@
+Reported:,5,4,4,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/apache/kvrocks/issues/3700,Fixed,,,Functional,,,"XDEL counts a repeated ID once per occurrence, desyncing and then underflowing the stream length",Ongoing Project
+,https://github.com/apache/kvrocks/issues/3702,Fixed,,,Functional,,,"XDEL of several IDs recomputes first/last entry from a stale snapshot, leaving stream metadata on a deleted entry (XINFO STREAM ""no such key"", XTRIM MINID deletes a survivor)",Ongoing Project
+,https://github.com/apache/kvrocks/issues/3703,Pending,,,Crash,,,"SORT ... STORE does not mark its destination key as modified, so a WATCH on that key never aborts EXEC",Ongoing Project
+ZDIFFSTORE,https://github.com/apache/kvrocks/issues/3729,Fixed,,,Crash,,,`ZDIFFSTORE` and `ZINTERSTORE` with numkeys 0 crash the server (SIGSEGV),Ongoing Project
+XADD,https://github.com/apache/kvrocks/issues/3730,Fixed,,,Functional,,,"`XADD` accepts an ID with ms 2^64-1, after which `XADD *` wraps to `0-0` and entries become invisible",Ongoing Project

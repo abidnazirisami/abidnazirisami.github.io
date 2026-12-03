@@ -1,4 +1,4 @@
-Reported:,38,34,17,,,2,,,
+Reported:,46,40,23,,,3,,,
 ,,,,,,,,,
 api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
 jax-scipy-special-betaln;jax-scipy-special-beta;jax-scipy-special-betaln--again;jax-scipy-special-beta--again;jax-scipy-special-betaln--long;jax-scipy-special-beta--long,https://github.com/jax-ml/jax/issues/40653,Confirmed,,,Functional,,,"betaln and beta inaccurate for max(a,b) >= 8 (algdiv transcription error)",Agentic-PBT
@@ -39,3 +39,11 @@ jax-numpy-floor-divide;jax-numpy-floor-divide--long,https://github.com/jax-ml/ja
 jax-scipy-special-expi--again;jax-scipy-special-expi--long,https://github.com/jax-ml/jax/issues/41207,Fixed,,,Functional,Yes,,jax.scipy.special.expi(0.0) returns nan instead of -inf,Agentic-PBT
 jax-scipy-stats-poisson--again,https://github.com/jax-ml/jax/issues/41208,Fixed,,,Functional,,,"poisson.logpmf tests k for integrality instead of k - loc, so a fractional loc gives every support point probability zero",Agentic-PBT
 jax#1;jax_1,https://github.com/jax-ml/jax/issues/41246,Fixed,,,Functional,,,jnp.add.reduceat and jnp.multiply.reduceat ignore the dtype argument,Agentic-PBT
+jnp.nonzero,https://github.com/jax-ml/jax/issues/42233,Fixed,,,Functional,,,jnp.nonzero with size pads with 0 instead of fill_value when the input is empty,Ongoing Project
+jnp.take,https://github.com/jax-ml/jax/issues/42377,Rejected,,,Functional,,,Closed as duplicate,Ongoing Project
+jnp.nan_to_num,https://github.com/jax-ml/jax/issues/42406,Fixed,,,Functional,,,`jnp.nan_to_num` replaces a substituted value again when `nan` or `posinf` is infinite,Ongoing Project
+jnp.choose,https://github.com/jax-ml/jax/issues/42464,Fixed,,,Functional,,,jnp.choose gives wrong results for in-bounds uint8/int8 indices when len(choices) does not fit the index dtype,Ongoing Project
+jnp.interp,https://github.com/jax-ml/jax/issues/42650,Fixed,,,Functional,,,"jnp.interp is flat on intervals narrower than spacing(eps), including at the last knot",Ongoing Project
+,https://github.com/jax-ml/jax/issues/42657,Fixed,,,Functional,,,"uint32 index arrays with values >= 2**31 become negative: x[idx] and .at[...](mode='clip') return element 0, take_along_axis returns x[-1]",Ongoing Project
+jnp.put,https://github.com/jax-ml/jax/issues/43094,Fixed,,,Functional,,,"`jnp.put` without mode wraps negative indices; the documented default is `clip`, which does not",Ongoing Project
+Array.view,https://github.com/jax-ml/jax/issues/43133,Pending,,,Functional,,,"`Array.view` from float32 to complex64 loses information (-0.0 becomes 0.0, real part next to inf becomes nan)",Ongoing Project

@@ -1,0 +1,10 @@
+Reported:,7,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/kubernetes/kubernetes/issues/143637,Pending,,,Functional,,,"Server-side apply that removes a manager's last finalizer also removes the `foregroundDeletion` or `orphan` finalizer, and the object is deleted at once",Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/143638,Pending,,,Functional,,,"Strategic merge patch with `""$deleteFromPrimitiveList/<field>"": null` deletes the whole field instead of no element",Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/143868,Pending,,,Functional,,,Cluster-wide list with `fieldSelector=metadata.namespace=<ns>` and `limit` repeats objects or ends early on the continued page,Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/143905,Pending,,,Functional,,,"List with `limit` and `resourceVersion` (no `resourceVersionMatch`) is served at the latest revision, not the exact one, when the field selector names one object",Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/144203,Pending,,,Functional,,,A `/scale` update that keeps `spec.replicas` unchanged drops the creating manager's ownership of `spec.replicas`; a later server-side apply then changes it without a conflict,Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/144472,Pending,,,Functional,,,DeviceClass with opaque config parameters: a labels-only or empty patch increments metadata.generation,Ongoing Project
+,https://github.com/kubernetes/kubernetes/issues/144636,Pending,,,Functional,,,"Server-side apply rounds integers outside int64 in RawExtension fields (DeviceClass opaque parameters, ControllerRevision data), even when the apply sets only a label",Ongoing Project

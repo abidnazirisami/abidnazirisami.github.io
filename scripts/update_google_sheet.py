@@ -32,20 +32,10 @@ SPREADSHEET_ID = "1r03ajIybbPeLBqHdxbD54Qghwoy8NjL2weeh89vX7wM"
 # The sibling scripts are imported by name, whether this file is run or imported.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bug_titles import load_titles as load_cached_titles  # noqa: E402
+from apps import load_apps  # noqa: E402
 
-SHEET_CONFIGS = [
-    {"name": "PyTorch", "file": "pytorch.csv"},
-    {"name": "TensorFlow", "file": "tensorflow.csv"},
-    {"name": "Jax", "file": "jax.csv"},
-    {"name": "vLLM", "file": "vllm.csv"},
-    {"name": "SGLang", "file": "sglang.csv"},
-    {"name": "ArangoDB", "file": "arangodb.csv"},
-    {"name": "cronie", "file": "cronie.csv"},
-    {"name": "PostgreSQL", "file": "postgresql.csv"},
-    {"name": "Clang_LLVM", "file": "clang_llvm.csv"},
-    {"name": "GCC", "file": "gcc.csv"},
-    {"name": "OpenSSH", "file": "openssh.csv"},
-]
+# One tab per application in bugs/apps.json.
+SHEET_CONFIGS = [{"name": app["sheet"], "file": app["file"]} for app in load_apps()]
 
 STATUS_NORMALIZE = {
     "confirmed": "Confirmed",
@@ -196,7 +186,7 @@ def main():
         print(f"Prepared '{cfg['name']}': {len(table) - 3} bugs")
 
     if args.dry_run:
-        print("\n[Dry Run] Prepared all 11 application sheets.")
+        print(f"\n[Dry Run] Prepared all {len(SHEET_CONFIGS)} application sheets.")
         print(f"Target Sheet ID: {SPREADSHEET_ID}")
         print("To update live, run with --credentials <file.json> or --token <token>.")
         return
@@ -213,7 +203,7 @@ def main():
         print(f"     https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit")
         print("  2. Click: Extensions > Apps Script")
         print("  3. Paste the contents of 'scripts/google_apps_script.js' into Code.gs and click 'Run'.")
-        print("     All 11 application tabs will be populated automatically!\n")
+        print(f"     All {len(SHEET_CONFIGS)} application tabs will be populated automatically!\n")
         print("Method 2 (Import Excel File):")
         print("  1. In your Google Sheet, click File > Import > Upload.")
         print(f"  2. Select: {BUGS_DIR / 'Reported_Bugs_Complete.xlsx'}")

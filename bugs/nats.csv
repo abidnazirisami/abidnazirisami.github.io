@@ -1,0 +1,8 @@
+Reported:,5,3,3,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/nats-io/nats-server/issues/8836,Fixed,,,Functional,,,"AckPolicy all: after the ack of a redelivered message, acks of messages delivered before it are ignored and those messages are redelivered",Ongoing Project
+,https://github.com/nats-io/nats-server/issues/8858,Fixed,,,Functional,,,"DeliverPolicy last_per_subject: after a server restart or a stream restore the consumer delivers superseded messages, and after CONSUMER.RESET it skips an unacked message",Ongoing Project
+,https://github.com/nats-io/nats-server/issues/8868,Fixed,,,Functional,,,Restore of a V2 stream snapshot loses the Nats-Msg-Id dedupe state: a duplicate is stored and Nats-Expected-Last-Msg-Id is refused,Ongoing Project
+,https://github.com/nats-io/nats-server/issues/8981,Pending,,,Functional,,,Settings `max_msgs_per_subject` on a sealed stream deletes messages,Ongoing Project
+,https://github.com/nats-io/nats-server/issues/8982,Pending,,,Functional,,,An ack on a sealed work-queue stream removes the message,Ongoing Project

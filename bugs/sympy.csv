@@ -1,0 +1,5 @@
+Reported:,2,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+Poly.all_roots,https://github.com/sympy/sympy/issues/31498,Pending,,,Functional,,,`Poly.all_roots()` and `rootof` never return for `(8*x**2 + 12*x + 9)*(x - 1)`,Ongoing Project
+RootSum,https://github.com/sympy/sympy/issues/31499,Pending,,,Functional,,,`RootSum` gives wrong results when a symbol is named `r0` (wrong derivative of an integral),Ongoing Project

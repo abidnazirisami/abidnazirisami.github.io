@@ -1,0 +1,8 @@
+Reported:,5,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/Snapchat/KeyDB/issues/982,Pending,,,Functional,,,"[BUG] `DECRBY k -9223372036854775808` stores a wrapped value instead of failing (fixed in Redis 7.0, still in KeyDB 6.3.4)",Ongoing Project
+,https://github.com/Snapchat/KeyDB/issues/983,Pending,,,Functional,,,[BUG] SET ... KEEPTTL on a logically expired key replies OK and then loses the value,Ongoing Project
+,https://github.com/Snapchat/KeyDB/issues/984,Pending,,,Crash,,,"[BUG] KEYDB.NHSET and KEYDB.HRENAME modify a key without signalling it: WATCH never aborts, and the dataset is not marked dirty",Ongoing Project
+,https://github.com/Snapchat/KeyDB/issues/985,Pending,,,Functional,,,[BUG] GEOSEARCH BYBOX misses members that are inside the box,Ongoing Project
+,https://github.com/Snapchat/KeyDB/issues/986,Pending,,,Crash,,,[CRASH] `LLEN` or `LPOP` on a key written by `KEYDB.NHSET` with more than one value crashes the server,Ongoing Project

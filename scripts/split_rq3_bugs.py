@@ -41,6 +41,9 @@ def load_status_updates() -> Dict[str, str]:
 # The tool column names the technique that found the bug. The model behind each
 # run stays in the Model column of rq3_bugs_reported.csv.
 TOOL_NAME = "Agentic-PBT"
+# Label that sync_github_issues.py gives a report whose project is not known
+# yet. When rq3_bugs_reported.csv later lists the same link, its row wins.
+ONGOING_PROJECT = "Ongoing Project"
 
 URL_RE = re.compile(r"https?://[^\s,\);\"]+")
 GH_PR_RE = re.compile(r"https?://github\.com/[^/]+/[^/]+/pull/\d+")
@@ -151,10 +154,13 @@ def update_pytorch_csv(new_rows: List[Dict[str, str]]) -> int:
 
     # Drop the rows an earlier run of this script appended, so that a rerun
     # picks up status changes in rq3_bugs_reported.csv.
+    rq3_links = {r["link"] for r in new_rows}
     kept = lines[:3]
     for l in lines[3:]:
         parts = list(csv.reader([l]))
         if parts and parts[0] and parts[0][-1].strip() == TOOL_NAME:
+            continue
+        if parts and len(parts[0]) > 1 and parts[0][-1].strip() == ONGOING_PROJECT and parts[0][1].strip() in rq3_links:
             continue
         kept.append(l)
     lines = kept
@@ -211,6 +217,27 @@ def update_pytorch_csv(new_rows: List[Dict[str, str]]) -> int:
     return added_count
 
 
+def read_other_rows(csv_path: Path, rq3_links: set) -> List[Dict[str, str]]:
+    """Rows of an application CSV that did not come from rq3_bugs_reported.csv.
+
+    These are the reports added by hand or by sync_github_issues.py. A row
+    labelled ONGOING_PROJECT is dropped once rq3_bugs_reported.csv lists its link.
+    """
+    if not csv_path.exists():
+        return []
+    lines = csv_path.read_text(encoding="utf-8").splitlines()[2:]
+    kept = []
+    for r in csv.DictReader(lines):
+        tool = (r.get("tool") or "").strip()
+        link = (r.get("link") or "").strip()
+        if not link or tool == TOOL_NAME:
+            continue
+        if tool == ONGOING_PROJECT and link in rq3_links:
+            continue
+        kept.append({k: (v or "") for k, v in r.items() if k is not None})
+    return kept
+
+
 def main():
     if not RQ3_CSV_PATH.exists():
         print(f"Error: {RQ3_CSV_PATH} not found.")
@@ -240,9 +267,11 @@ def main():
             created_files.append("pytorch.csv (appended)")
         else:
             target_path = BUGS_DIR / target_filename
-            content = format_csv_content(extracted)
+            others = read_other_rows(target_path, {r["link"] for r in extracted})
+            content = format_csv_content(extracted + others)
             target_path.write_text(content, encoding="utf-8")
-            print(f"Wrote {len(extracted)} rows to bugs/{target_filename}")
+            print(f"Wrote {len(extracted)} rows to bugs/{target_filename}"
+                  + (f" and kept {len(others)} rows from other sources" if others else ""))
             created_files.append(target_filename)
 
     print(f"\nSuccessfully divided rq3_bugs_reported.csv across {len(created_files)} files.")

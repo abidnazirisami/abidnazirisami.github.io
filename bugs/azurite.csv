@@ -1,0 +1,11 @@
+Reported:,8,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/Azure/Azurite/issues/2884,Pending,,,Functional,,,Container-scoped Blob Batch runs subrequests on another container whose name starts with the scope container's name,Ongoing Project
+,https://github.com/Azure/Azurite/issues/2890,Pending,,,Functional,,,"Copy Blob shares the source's page ranges and append-block list with the copy: writing to the copy changes the source, and writing to a restored blob changes its snapshot",Ongoing Project
+,https://github.com/Azure/Azurite/issues/2901,Pending,,,Functional,,,Copy Blob over an existing block blob replaces the destination's access tier with the source's when `x-ms-access-tier` is not sent,Ongoing Project
+x-ms-tags,https://github.com/Azure/Azurite/issues/2908,Pending,,,Functional,,,"`x-ms-tags` parsing: a tag value containing `=` is cut at the `=`, and a tag without `=` or with a bad `%` escape answers 500",Ongoing Project
+,https://github.com/Azure/Azurite/issues/2918,Pending,,,Functional,,,Put Page with x-ms-page-write: clear and an open-ended range (bytes=0-) or no range clears the whole blob,Ongoing Project
+,https://github.com/Azure/Azurite/issues/2919,Pending,,,Functional,,,Copy Blob of a sealed append blob creates an unsealed copy that accepts Append Block,Ongoing Project
+,https://github.com/Azure/Azurite/issues/2922,Pending,,,Functional,,,"Writes ignore x-ms-if-tags when If-Match, If-None-Match, If-Modified-Since or If-Unmodified-Since is also sent: Delete Blob deletes a blob whose tag condition is false",Ongoing Project
+,https://github.com/Azure/Azurite/issues/2923,Pending,,,Functional,,,Set Container ACL and Create Container accept an undefined x-ms-blob-public-access value; the container then answers 500 to every request and cannot be repaired or deleted,Ongoing Project

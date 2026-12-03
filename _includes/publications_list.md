@@ -6,7 +6,7 @@
     <details class="disclosure">
     <summary>Summary</summary>
     <div class="disclosure__body" markdown="0">
-        This paper presents a multi-domain study of how well LLMs generalize as Property-Based Test (PBT) writers. We use <a href="https://arxiv.org/pdf/2307.04346">Proptest-AI</a> and <a href="https://arxiv.org/pdf/2510.09907?">Agentic-PBT</a>, two LLM-based methods for writing PBTs, as instruments to test <b>10</b> applications from <b>5</b> domains: deep learning libraries, databases, system software, compilers, and LLM serving engines. We filed <b>180</b> bug reports, <b>44</b> of which duplicate reports others filed after the models' knowledge cutoffs; maintainers have confirmed <b>65</b> of the remaining reports, spanning all <b>5</b> domains, and fixed <b>23</b>. Comparing against domain-specific fuzzers, we find that the fuzzers cover more of the compilers and of PostgreSQL but less of PyTorch than Agentic-PBT, and that low observability is the main obstacle for LLM-based PBT writers.
+        This paper presents a multi-domain study of how well LLMs generalize as Property-Based Test (PBT) writers. We use <a href="https://arxiv.org/pdf/2307.04346">Proptest-AI</a> and <a href="https://arxiv.org/pdf/2510.09907?">Agentic-PBT</a>, two LLM-based methods for writing PBTs, as instruments to test <b>10</b> applications from <b>5</b> domains: deep learning libraries, databases, system software, compilers, and LLM serving engines. We filed <b>183</b> bug reports, <b>44</b> of which duplicate reports others filed after the models' knowledge cutoffs; maintainers have confirmed <b>83</b> of the remaining reports, spanning all <b>5</b> domains, and fixed <b>39</b>. Comparing against domain-specific fuzzers, we find that the fuzzers cover more of the compilers and of PostgreSQL but less of PyTorch than Agentic-PBT, and that low observability is the main obstacle for LLM-based PBT writers.
     </div>
     </details>
 2. <span class="pub-title">A Comprehensive Study of Bugs from Deep Learning Library Fuzzers</span>
@@ -17,7 +17,7 @@
     <details class="disclosure">
     <summary>Summary</summary>
     <div class="disclosure__body" markdown="0">
-        We present a large-scale empirical study of <b>220</b> bugs reported by five state-of-the-art Deep Learning library testing techniques, reproducing each bug and analyzing its triggering input and root cause. We find that <b>70%</b> of the bugs are validation bugs triggered by simple invalid-input patterns rather than deep logic errors, and identify <b>94</b> distinct input patterns capable of triggering them. Exploiting these patterns, we build a mutational fuzzing tool that uncovers <b>46</b> new bugs in Deep Learning libraries, <b>30</b> of which have been confirmed.
+        We present a large-scale empirical study of <b>220</b> bugs reported by five state-of-the-art Deep Learning library testing techniques, reproducing each bug and analyzing its triggering input and root cause. We find that <b>70%</b> of the bugs are validation bugs triggered by simple invalid-input patterns rather than deep logic errors, and identify <b>94</b> distinct input patterns capable of triggering them. Exploiting these patterns, we build a mutational fuzzing tool that uncovers <b>46</b> new bugs in Deep Learning libraries, <b>32</b> of which have been confirmed.
     </div>
     </details>
 3. <span class="pub-title">How Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?</span> <span class="pub-links"><a href="{{ '/papers/flashfuzz-icst2026.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa fa-file-pdf" aria-hidden="true"></i> pdf</a> <a href="https://github.com/ncsu-swat/flashfuzz"><i class="fa fa-tools" aria-hidden="true"></i> tool</a></span>
@@ -30,7 +30,7 @@
     <details class="disclosure">
     <summary>Summary</summary>
     <div class="disclosure__body" markdown="0">
-        This work presents the first in-depth study confirming the effectiveness of Coverage-Guided Fuzzing (CGF) for testing Deep Learning library APIs. We introduce FlashFuzz, a novel tool that makes this possible by using Large Language Models (LLMs) to automatically synthesize and repair the required test harnesses. Our approach vastly outperforms state-of-the-art fuzzers in code coverage (up to <b>+212%</b>) and speed (up to <b>1182x</b>), leading to the discovery of <b>42</b> new bugs in PyTorch and TensorFlow.
+        This work presents the first in-depth study confirming the effectiveness of Coverage-Guided Fuzzing (CGF) for testing Deep Learning library APIs. We introduce FlashFuzz, a novel tool that makes this possible by using Large Language Models (LLMs) to automatically synthesize and repair the required test harnesses. Our approach vastly outperforms state-of-the-art fuzzers in code coverage (up to <b>+212%</b>) and speed (up to <b>1182x</b>), leading to the discovery of <b>54</b> new bugs in PyTorch and TensorFlow, <b>49</b> of which have been confirmed.
     </div>
     </details>
 4. <span class="pub-title">Testing Deep Learning Libraries via Neurosymbolic Constraint Learning</span> <span class="pub-links"><a href="https://arxiv.org/pdf/2601.15493"><i class="fa fa-file-pdf" aria-hidden="true"></i> pdf</a> <a href="https://github.com/ncsu-swat/centaur"><i class="fa fa-tools" aria-hidden="true"></i> tool</a></span>
@@ -42,7 +42,7 @@
     <details class="disclosure">
     <summary>Summary</summary>
     <div class="disclosure__body" markdown="0">
-        This paper introduces <b>Centaur</b>, a novel neurosymbolic technique to test Deep Learning library APIs by dynamically learning their input constraints. By uniquely combining a grammar-guided Large Language Model with an SMT solver, Centaur generates more valid and diverse test inputs than prior approaches. Our method significantly improves API and code coverage and has already found <b>26</b> new bugs in PyTorch and TensorFlow, <b>18</b> of which have been confirmed.
+        This paper introduces <b>Centaur</b>, a novel neurosymbolic technique to test Deep Learning library APIs by dynamically learning their input constraints. By uniquely combining a grammar-guided Large Language Model with an SMT solver, Centaur generates more valid and diverse test inputs than prior approaches. Our method significantly improves API and code coverage and has already found <b>26</b> new bugs in PyTorch and TensorFlow, <b>20</b> of which have been confirmed.
     </div>
     </details>
 5. <span class="pub-title">Misbehavior Forecasting for Focused Autonomous Driving Systems Testing</span> <span class="pub-links"><a href="https://arxiv.org/pdf/2512.18823"><i class="fa fa-file-pdf" aria-hidden="true"></i> pdf</a> <a href="https://github.com/ncsu-swat/foresee"><i class="fa fa-tools" aria-hidden="true"></i> tool</a></span>

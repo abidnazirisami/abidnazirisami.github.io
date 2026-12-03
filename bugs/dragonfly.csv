@@ -1,0 +1,6 @@
+Reported:,3,3,3,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+,https://github.com/dragonflydb/dragonfly/issues/8617,Fixed,,,Functional,,,XTRIM/XADD MINID accept the range specials '+' and '-'; MINID + deletes the whole stream,Ongoing Project
+,https://github.com/dragonflydb/dragonfly/issues/8628,Fixed,,,Functional,,,GET of a value >= 16 KB returns a zero-copy borrow that a later SETBIT mutates before the reply is sent,Ongoing Project
+,https://github.com/dragonflydb/dragonfly/issues/8629,Fixed,,,Functional,,,'*' is accepted as a stream ID outside XADD and the ID is then read uninitialized; XTRIM MINID * deletes the whole stream,Ongoing Project

@@ -1,0 +1,9 @@
+Reported:,6,0,0,,,0,,,
+,,,,,,,,,
+api(s),link,Status,data_dependent,comments,bug_type,pr,pr_link,note,tool
+attribute != value,https://github.com/meilisearch/meilisearch/issues/6710,Pending,,,Functional,,,"`attribute != value` returns no documents when no document has ever had the attribute, while `NOT attribute = value` returns all of them",Ongoing Project
+page,https://github.com/meilisearch/meilisearch/issues/6722,Pending,,,Functional,,,`page` near 2^63 makes the search offset wrap around and returns the first pages again,Ongoing Project
+,https://github.com/meilisearch/meilisearch/issues/6730,Pending,,,Functional,,,"A failed `indexUpdate` task that renames and changes the primary key keeps the rename, so the old index name disappears",Ongoing Project
+,https://github.com/meilisearch/meilisearch/issues/6776,Pending,,,Functional,,,"With a space in `nonSeparatorTokens`, a document is not found by its own text",Ongoing Project
+retrieveVectors,https://github.com/meilisearch/meilisearch/issues/6777,Pending,,,Functional,,,`retrieveVectors` with explicit `displayedAttributes` is inverted: `_vectors` is shown when not listed and hidden when listed,Ongoing Project
+attributesToRetrieve,https://github.com/meilisearch/meilisearch/issues/6778,Pending,,,Functional,,,`attributesToRetrieve` of a nested field returns an empty hit when `displayedAttributes` lists its parent,Ongoing Project
