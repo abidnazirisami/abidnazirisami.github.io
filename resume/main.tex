@@ -69,16 +69,20 @@
     \newcommand{\details}[1]{#1} % academic
     \newcommand{\professionalonly}[1]{} % academic
     \newcommand{\headgap}{\vspace{0.10 cm}} % entry heading -> its body
-    \newcommand{\entrygap}{\vspace{0.15 cm}} % between sibling entries
-    \newcommand{\sectiontopgap}{0.30 cm}
+    \newcommand{\entrygap}{\vspace{0.22 cm}} % between sibling entries
+    \newcommand{\listtopgap}{0.10 cm}
+    \newcommand{\listparsep}{0.10 cm}
+    \newcommand{\sectiontopgap}{0.32 cm}
     \newcommand{\sectionbotgap}{0.20 cm}
 \else
     \newcommand{\details}[1]{} % professional
     \newcommand{\professionalonly}[1]{#1} % professional
-    \newcommand{\headgap}{\vspace{0.06 cm}} % entry heading -> its body
-    \newcommand{\entrygap}{\vspace{0.12 cm}} % between sibling entries
-    \newcommand{\sectiontopgap}{0.22 cm}
-    \newcommand{\sectionbotgap}{0.14 cm}
+    \newcommand{\headgap}{\vspace{0.05 cm}} % entry heading -> its body
+    \newcommand{\entrygap}{\vspace{0.11 cm}} % between sibling entries
+    \newcommand{\listtopgap}{0.06 cm}
+    \newcommand{\listparsep}{0.06 cm}
+    \newcommand{\sectiontopgap}{0.20 cm}
+    \newcommand{\sectionbotgap}{0.12 cm}
 \fi
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -98,8 +102,8 @@
 \renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
 \newenvironment{highlights}{
     \begin{itemize}[
-        topsep=0.10 cm,
-        parsep=0.10 cm,
+        topsep=\listtopgap,
+        parsep=\listparsep,
         partopsep=0pt,
         itemsep=0pt,
         leftmargin=0 cm + 10pt
@@ -121,26 +125,30 @@
     \end{itemize}
 } % new environment for highlights for bullet entries
 
-\newenvironment{onecolentry}{
-    \begin{adjustwidth}{
-        0 cm + 0.00001 cm
-    }{
-        0 cm + 0.00001 cm
-    }
-}{
-    \end{adjustwidth}
+\newenvironment{onecolentry}{%
+    \par\begingroup
+}{%
+    \par\endgroup
 } % new environment for one column entries
 
-\newenvironment{twocolentry}[2][]{
-    \onecolentry
-    \def\secondColumn{#2}
-    \setcolumnwidth{\fill, 4.5 cm}
-    \begin{paracol}{2}
-}{
-    \switchcolumn \raggedleft \secondColumn
-    \end{paracol}
-    \endonecolentry
+\newenvironment{twocolentry}[2][4.5 cm]{%
+    \par\noindent
+    \def\secondColumn{#2}%
+    \def\secondColWidth{#1}%
+    \begin{minipage}[t]{\dimexpr\linewidth - \secondColWidth - \columnsep\relax}%
+    \raggedright
+}{%
+    \end{minipage}\hfill
+    \begin{minipage}[t]{\secondColWidth}%
+    \raggedleft \secondColumn
+    \end{minipage}\par
 } % new environment for two column entries
+
+\newenvironment{researchentry}{%
+    \par\noindent\begin{minipage}{\linewidth}%
+}{%
+    \end{minipage}\par%
+} % keep each research entry on a single page without overflowing
 
 \newenvironment{threecolentry}[3][]{
     \onecolentry
