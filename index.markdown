@@ -11,8 +11,8 @@ layout: home
   <div class="masthead__body">
     <div>
       <a class="lab-banner" href="https://ncsu.software/" target="_blank" rel="noopener">
-        <img src="{{ '/assets/wiser_logo_web.jpeg' | relative_url }}"
-             alt="WISER: Software Engineering at NC State, ncsu.software" width="1200" height="216">
+        <img src="{{ '/assets/wiser_logo.jpeg' | relative_url }}"
+             alt="WISER: Software Engineering at NC State, ncsu.software" width="4800" height="864">
       </a>
       <p class="masthead__where">
         Room 3228, Koch Hall (EB2) <br/>
