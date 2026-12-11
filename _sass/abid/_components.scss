@@ -870,3 +870,18 @@ a.trophy__cta {
 
 .error-page p + p { margin-top: var(--space-3); color: var(--ink-muted); }
 .error-page .button-row { justify-content: center; margin-top: var(--space-5); }
+
+/* Lab banner. The logo has its own white card and border, so it reads
+   correctly on both themes without extra framing. */
+.lab-banner {
+  display: block;
+  max-width: 16rem;
+  margin-bottom: var(--space-2);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+  }
+}

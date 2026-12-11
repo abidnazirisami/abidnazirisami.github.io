@@ -9,11 +9,17 @@ layout: home
   <img class="masthead__photo" src="{{ '/assets/Edited_Formal.png' | relative_url }}"
        alt="M M Abid Naziri" width="512" height="512">
   <div class="masthead__body">
-    <p class="masthead__where">
-      Room 3228, Koch Hall (EB2) <br/>
-      <img class="inline-logo" src="{{ '/favicon.ico' | relative_url }}" alt="" aria-hidden="true"> NC State University<br/>
-      Raleigh, USA
-    </p>
+    <div>
+      <a class="lab-banner" href="https://ncsu.software/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/wiser_logo_web.jpeg' | relative_url }}"
+             alt="WISER: Software Engineering at NC State, ncsu.software" width="1200" height="216">
+      </a>
+      <p class="masthead__where">
+        Room 3228, Koch Hall (EB2) <br/>
+        <img class="inline-logo" src="{{ '/favicon.ico' | relative_url }}" alt="" aria-hidden="true"> NC State University<br/>
+        Raleigh, USA
+      </p>
+    </div>
     <ul class="contact-links">
       <li><i class="fas fa-graduation-cap" aria-hidden="true"></i><a href="https://scholar.google.com/citations?hl=en&user=oJJIZNcAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
       <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:abidnazirisami@gmail.com">abidnazirisami@gmail.com</a></li>
@@ -38,7 +44,7 @@ layout: home
 
 <h2 id="about">Who am I?</h2>
 
-I am a fifth-year PhD candidate at [NC State](https://www.ncsu.edu/), where I work with [Dr. Marcelo d'Amorim](https://damorim.github.io/) in the [Software Engineering Group](https://ncsu.software/). My area of research is software testing. My dissertation focuses on finding bugs in deep learning libraries such as PyTorch, TensorFlow, and JAX. Before the PhD, I worked for more than three years as a Senior Software Engineer at [Enosis Solutions](https://www.enosisbd.com/). I expect to graduate in May 2027.
+I am a fifth-year PhD candidate at [NC State](https://www.ncsu.edu/), where I work with [Dr. Marcelo d'Amorim](https://damorim.github.io/) in [WISER](https://ncsu.software/), the software engineering lab. My area of research is software testing. My dissertation focuses on finding bugs in deep learning libraries such as PyTorch, TensorFlow, and JAX. Before the PhD, I worked for more than three years as a Senior Software Engineer at [Enosis Solutions](https://www.enosisbd.com/). I expect to graduate in May 2027.
 
 <h2 id="research">Research Interests</h2>
 
